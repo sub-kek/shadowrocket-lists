@@ -60,8 +60,6 @@ DOMAIN-SUFFIX,123860.com
 DOMAIN-SUFFIX,123912.com
 DOMAIN-SUFFIX,123952.com
 DOMAIN-SUFFIX,123957.com
-DOMAIN-SUFFIX,123juzi.com
-DOMAIN-SUFFIX,123juzi.net
 DOMAIN-SUFFIX,123pan.cn
 DOMAIN-SUFFIX,123pan.com
 DOMAIN-SUFFIX,123panpay.com
@@ -621,6 +619,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alibabacorp.com
 DOMAIN-SUFFIX,alibabadesign.com
 DOMAIN-SUFFIX,alibabadns.com
@@ -1615,6 +1614,8 @@ DOMAIN-SUFFIX,chatdrama.net
 DOMAIN-SUFFIX,chatglm.cn
 DOMAIN-SUFFIX,chatqidian.cn
 DOMAIN-SUFFIX,chatqidian.net
+DOMAIN-SUFFIX,chatterfly.cn
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,chattext.cn
 DOMAIN-SUFFIX,chatwrite.net
 DOMAIN-SUFFIX,chatxiaoxiang.com
@@ -3067,6 +3068,7 @@ DOMAIN-SUFFIX,gitcode.net
 DOMAIN-SUFFIX,gitdrone.cn
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,gitv.cn
 DOMAIN-SUFFIX,gitv.tv
 DOMAIN-SUFFIX,gjgbdszt.cn
@@ -7277,6 +7279,7 @@ DOMAIN-SUFFIX,wooyun.org
 DOMAIN-SUFFIX,woozooo.com
 DOMAIN-SUFFIX,woread.com.cn
 DOMAIN-SUFFIX,workbuddy.cn
+DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,workercn.cn
 DOMAIN-SUFFIX,worktile.com
 DOMAIN-SUFFIX,worldofship.cn

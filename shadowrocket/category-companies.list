@@ -147,7 +147,6 @@ DOMAIN-SUFFIX,actifio.com
 DOMAIN-SUFFIX,adam.jp
 DOMAIN-SUFFIX,adaptivecards.io
 DOMAIN-SUFFIX,adbecrsl.com
-DOMAIN,adcdownload.apple.com.akadns.net
 DOMAIN-SUFFIX,addthis.com
 DOMAIN-SUFFIX,addthiscdn.com
 DOMAIN-SUFFIX,addthisedge.com
@@ -264,6 +263,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,alienware.ae
 DOMAIN-SUFFIX,alienware.at
@@ -518,6 +518,7 @@ DOMAIN-SUFFIX,apple-store.cn
 DOMAIN-SUFFIX,apple-store.net
 DOMAIN-SUFFIX,apple-store.wang
 DOMAIN-SUFFIX,apple-studies.com
+DOMAIN-SUFFIX,apple-support.akadns.net
 DOMAIN-SUFFIX,apple-usa.net
 DOMAIN-SUFFIX,apple-watch.com.ru
 DOMAIN-SUFFIX,apple.ae
@@ -541,7 +542,7 @@ DOMAIN-SUFFIX,apple.co.th
 DOMAIN-SUFFIX,apple.co.uk
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.com.af
-DOMAIN,apple.com.akadns.net
+DOMAIN-SUFFIX,apple.com.akadns.net
 DOMAIN-SUFFIX,apple.com.au
 DOMAIN-SUFFIX,apple.com.bo
 DOMAIN-SUFFIX,apple.com.br
@@ -549,6 +550,7 @@ DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,apple.com.co
 DOMAIN-SUFFIX,apple.com.de
 DOMAIN-SUFFIX,apple.com.do
+DOMAIN-SUFFIX,apple.com.edgekey.net
 DOMAIN-SUFFIX,apple.com.gr
 DOMAIN-SUFFIX,apple.com.gy
 DOMAIN-SUFFIX,apple.com.jm
@@ -1837,13 +1839,13 @@ DOMAIN-SUFFIX,ccpsx.com
 DOMAIN-SUFFIX,cdkworkshop.com
 DOMAIN-SUFFIX,cdmatech.com
 DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,cdn-apple.com.akadns.net
 DOMAIN-SUFFIX,cdn-vk.net
 DOMAIN-SUFFIX,cdn-vk.ru
 DOMAIN,cdn.globalsigncdn.com.cdn.cloudflare.net
 DOMAIN,cdn.js7k.com
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,cdnmail.ru
-DOMAIN,cds.apple.com.akadns.net
 DOMAIN-SUFFIX,cegid-cloud.cn
 DOMAIN-SUFFIX,celebgramme.com
 DOMAIN-SUFFIX,celeron.com
@@ -1856,7 +1858,6 @@ DOMAIN-SUFFIX,ceramics-cadcam.com
 DOMAIN-SUFFIX,cert-gib.com
 DOMAIN-SUFFIX,cert-gib.ru
 DOMAIN-SUFFIX,certificate-transparency.org
-DOMAIN,certs-lb.apple.com.akadns.net
 DOMAIN-SUFFIX,cfblob.com
 DOMAIN-SUFFIX,cfd-tv.com
 DOMAIN-SUFFIX,cfdesign.com
@@ -1986,12 +1987,7 @@ DOMAIN-SUFFIX,civil3d.com
 DOMAIN-SUFFIX,civilcc.com
 DOMAIN-SUFFIX,civilsoftware.net
 DOMAIN-SUFFIX,civitai.com
-DOMAIN,cl1-cdn.origin-apple.com.akadns.net
-DOMAIN,cl2-cdn.origin-apple.com.akadns.net
 DOMAIN,cl2.apple.com.edgekey.net.globalredir.akadns.net
-DOMAIN,cl3-cdn.origin-apple.com.akadns.net
-DOMAIN,cl4-cdn.origin-apple.com.akadns.net
-DOMAIN,cl5-cdn.origin-apple.com.akadns.net
 DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,clck.ru
 DOMAIN-SUFFIX,clco.cc
@@ -2000,7 +1996,6 @@ DOMAIN-SUFFIX,click-sec.com
 DOMAIN-SUFFIX,click-url.com
 DOMAIN-SUFFIX,clickedu.co.uk
 DOMAIN,clickserve.cc-dt.com
-DOMAIN,clientflow.apple.com.akadns.net
 DOMAIN-SUFFIX,climate-server.com
 DOMAIN-SUFFIX,cloudapp.net
 DOMAIN-SUFFIX,cloudappsecurity.com
@@ -2053,8 +2048,6 @@ DOMAIN-SUFFIX,compass-system.com
 DOMAIN-SUFFIX,compass-systems.com
 DOMAIN-SUFFIX,componentkit.org
 DOMAIN-SUFFIX,compresspdf.new
-DOMAIN,configuration-lb.ls-apple.com.akadns.net
-DOMAIN,configuration.apple.com.akadns.net
 DOMAIN-SUFFIX,connect-in-canada.com
 DOMAIN-SUFFIX,conoha.jp
 DOMAIN-SUFFIX,conscrypt.com
@@ -2102,7 +2095,6 @@ DOMAIN-SUFFIX,creativesdk.com
 DOMAIN-SUFFIX,creatwhatsnext.com
 DOMAIN-SUFFIX,creditkarma.com
 DOMAIN-SUFFIX,crit-staging.com
-DOMAIN,crl-lb.apple.com.akadns.net
 DOMAIN,crl.versign.net
 DOMAIN-SUFFIX,crmdynint-gcc.com
 DOMAIN-SUFFIX,crmdynint.com
@@ -2166,7 +2158,6 @@ DOMAIN-SUFFIX,david-laserscanner.com
 DOMAIN-SUFFIX,dbo-dengi.online
 DOMAIN-SUFFIX,dclk
 DOMAIN-SUFFIX,dctbeatsbydre.com
-DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN-SUFFIX,dealsbeatsblackfriday.com
 DOMAIN-SUFFIX,debug.com
 DOMAIN-SUFFIX,debugproject.com
@@ -3630,8 +3621,6 @@ DOMAIN-SUFFIX,groupib.sg
 DOMAIN-SUFFIX,groupib.us
 DOMAIN-SUFFIX,groups.com
 DOMAIN,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
-DOMAIN,gspe19-2-cn-ssl.ls-apple.com.akadns.net
-DOMAIN,gspe19-cn.ls-apple.com.akadns.net
 DOMAIN-SUFFIX,gsrc.io
 DOMAIN,gstatic-cn.com
 DOMAIN-SUFFIX,gstatic.cn
@@ -3937,7 +3926,9 @@ DOMAIN-SUFFIX,icloud-isupport.com
 DOMAIN-SUFFIX,icloud-sandbox.com
 DOMAIN-SUFFIX,icloud.ch
 DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud.com.akadns.net
 DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,icloud.com.edgekey.net
 DOMAIN-SUFFIX,icloud.de
 DOMAIN-SUFFIX,icloud.ee
 DOMAIN-SUFFIX,icloud.fi
@@ -4078,10 +4069,6 @@ DOMAIN-SUFFIX,indiaipad.com
 DOMAIN-SUFFIX,infoq.jp
 DOMAIN-SUFFIX,infraworks.com
 DOMAIN-SUFFIX,ingads.com
-DOMAIN,init-p01md-lb.push-apple.com.akadns.net
-DOMAIN,init-p01st-lb.push-apple.com.akadns.net
-DOMAIN,init-s01st-lb.push-apple.com.akadns.net
-DOMAIN,init.gc-lb.apple.com.akadns.net
 DOMAIN-SUFFIX,inkchoice.com
 DOMAIN-SUFFIX,inlethd.com
 DOMAIN-SUFFIX,inplat.ru
@@ -4398,7 +4385,6 @@ DOMAIN-SUFFIX,iphine.com
 DOMAIN-SUFFIX,iphone-8.com.cn
 DOMAIN-SUFFIX,iphone-cd.com
 DOMAIN-SUFFIX,iphone-cn.com
-DOMAIN,iphone-ld.origin-apple.com.akadns.net
 DOMAIN-SUFFIX,iphone-sh.com
 DOMAIN-SUFFIX,iphone-vip1.com
 DOMAIN-SUFFIX,iphone-vip2.com
@@ -4762,6 +4748,7 @@ DOMAIN-SUFFIX,lovebeatsdr.com
 DOMAIN-SUFFIX,lovemarca.com
 DOMAIN-SUFFIX,lovina.app
 DOMAIN-SUFFIX,lrfdsoftware.com
+DOMAIN-SUFFIX,ls-apple.com.akadns.net
 DOMAIN-SUFFIX,luckysrv.de
 DOMAIN-SUFFIX,lunchwithpype.com
 DOMAIN-SUFFIX,lvcampaign.com
@@ -4935,8 +4922,6 @@ DOMAIN-SUFFIX,meshmixer.com
 DOMAIN-SUFFIX,meshmixerforum.com
 DOMAIN-SUFFIX,messenger.com
 DOMAIN-SUFFIX,messengerdevelopers.com
-DOMAIN,mesu-cdn.apple.com.akadns.net
-DOMAIN,mesu-china.apple.com.akadns.net
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,metaaiusercontent.com
@@ -5651,11 +5636,11 @@ DOMAIN-SUFFIX,oraclefoundation.org
 DOMAIN-SUFFIX,oracleimg.com
 DOMAIN-SUFFIX,oracleinfinity.io
 DOMAIN-SUFFIX,orbitera.com
+DOMAIN-SUFFIX,origin-apple.com.akadns.net
 DOMAIN-SUFFIX,orithegame.com
 DOMAIN-SUFFIX,orthopaedic-cadcam.com
 DOMAIN-SUFFIX,orthotics-cadcam.com
 DOMAIN-SUFFIX,osaipo.jp
-DOMAIN,oscdn.origin-apple.com.akadns.net
 DOMAIN-SUFFIX,oshiete.ai
 DOMAIN-SUFFIX,ospray.net
 DOMAIN-SUFFIX,ospray.org
@@ -5805,7 +5790,6 @@ DOMAIN-SUFFIX,printspots.net
 DOMAIN-SUFFIX,prismlive.com
 DOMAIN-SUFFIX,privacysandbox.com
 DOMAIN-SUFFIX,prod-my.games
-DOMAIN,prod-support.apple-support.akadns.net
 DOMAIN-SUFFIX,profilemaster.com
 DOMAIN-SUFFIX,progress.com
 DOMAIN-SUFFIX,projectara.com
@@ -5826,7 +5810,7 @@ DOMAIN-SUFFIX,pub.dev
 DOMAIN-SUFFIX,publicsuffix.org
 DOMAIN-SUFFIX,publishproxy.com
 DOMAIN-SUFFIX,pullstring.net
-DOMAIN,push-apple.com.akadns.net
+DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN-SUFFIX,pushgrow.io
 DOMAIN-SUFFIX,pv-cdn.net
 DOMAIN-SUFFIX,pwabuilder.com
@@ -6366,12 +6350,9 @@ DOMAIN-SUFFIX,stcroixmosquitoproject.com
 DOMAIN-SUFFIX,steelbrick.com
 DOMAIN-SUFFIX,stingrayengine.com
 DOMAIN-SUFFIX,stmicroelectronics.com.cn
-DOMAIN,stocks-sparkline-lb.apple.com.akadns.net
 DOMAIN-SUFFIX,storageclassmemory.io
 DOMAIN-SUFFIX,storageclassmemory.org
-DOMAIN,store.apple.com.edgekey.net
 DOMAIN,store.apple.com.edgekey.net.globalredir.akadns.net
-DOMAIN,store.storeimages.apple.com.akadns.net
 DOMAIN-SUFFIX,straightouttasomewhere.com
 DOMAIN-SUFFIX,studiobeatsbydrdre.com
 DOMAIN-SUFFIX,studiodell.com
@@ -6394,7 +6375,6 @@ DOMAIN-SUFFIX,sun.com
 DOMAIN-SUFFIX,sundanceignite2016.com
 DOMAIN-SUFFIX,sundayready.com
 DOMAIN-SUFFIX,supersrv.de
-DOMAIN,support-china.apple-support.akadns.net
 DOMAIN-SUFFIX,support-uber.com
 DOMAIN-SUFFIX,supportfacebook.com
 DOMAIN-SUFFIX,surface.com
@@ -6408,15 +6388,12 @@ DOMAIN-SUFFIX,svc.ms
 DOMAIN-SUFFIX,sverigebeatsbydrdre.com
 DOMAIN-SUFFIX,sway-cdn.com
 DOMAIN-SUFFIX,sway.com
-DOMAIN,swcatalog-cdn.apple.com.akadns.net
-DOMAIN,swdist.apple.com.akadns.net
 DOMAIN-SUFFIX,sweb.ru
 DOMAIN-SUFFIX,swift.org
 DOMAIN-SUFFIX,swiftui.cn
 DOMAIN-SUFFIX,swiftui.com.cn
 DOMAIN-SUFFIX,swiss-machining.com
 DOMAIN-SUFFIX,swiss-turn.com
-DOMAIN,swscan-cdn.apple.com.akadns.net
 DOMAIN-SUFFIX,symantec.com
 DOMAIN-SUFFIX,symantecliveupdate.com
 DOMAIN-SUFFIX,synaptic.net
@@ -6643,7 +6620,6 @@ DOMAIN-SUFFIX,umschool.net
 DOMAIN-SUFFIX,unfiltered.news
 DOMAIN-SUFFIX,universalscalablefirmware.org
 DOMAIN-SUFFIX,unlocklimitlesslearning.com
-DOMAIN,updates-http.cdn-apple.com.akadns.net
 DOMAIN-SUFFIX,upfrontcfd.com
 DOMAIN-SUFFIX,upfrontfea.com
 DOMAIN-SUFFIX,uplinq.com
@@ -6667,7 +6643,6 @@ DOMAIN-SUFFIX,v8.dev
 DOMAIN-SUFFIX,v8project.org
 DOMAIN-SUFFIX,vagrantcloud.com
 DOMAIN-SUFFIX,vagrantup.com
-DOMAIN,valid.origin-apple.com.akadns.net
 DOMAIN-SUFFIX,value-domain.com
 DOMAIN-SUFFIX,value-server.com
 DOMAIN-SUFFIX,valuegb.com
@@ -6884,7 +6859,6 @@ DOMAIN-SUFFIX,wbd.ms
 DOMAIN-SUFFIX,wd.com
 DOMAIN-SUFFIX,wdc.com
 DOMAIN-SUFFIX,weather
-DOMAIN,weather-data.apple.com.akadns.net
 DOMAIN-SUFFIX,weatherchannel
 DOMAIN-SUFFIX,web-instagram.net
 DOMAIN-SUFFIX,web.app
@@ -7010,7 +6984,6 @@ DOMAIN-SUFFIX,wsimg.com
 DOMAIN-SUFFIX,wuxiapple.com
 DOMAIN-SUFFIX,wwapple.net
 DOMAIN-SUFFIX,wwtbam.com
-DOMAIN,www-cdn.icloud.com.akadns.net
 DOMAIN-SUFFIX,www-facebook.com
 DOMAIN-SUFFIX,www-sms-apple.com
 DOMAIN,www.apple.com.edgekey.net.globalredir.akadns.net
