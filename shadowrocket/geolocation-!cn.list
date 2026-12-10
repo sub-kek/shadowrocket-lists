@@ -15747,7 +15747,6 @@ DOMAIN-SUFFIX,ntdvideo.tw
 DOMAIN-SUFFIX,ntdvn.com
 DOMAIN-SUFFIX,ntl.fyi
 DOMAIN-SUFFIX,ntnews.com.au
-DOMAIN,ntp-c.colorado.edu
 DOMAIN-SUFFIX,ntp-os01.ocn.ad.jp
 DOMAIN-SUFFIX,ntp-tk01.ocn.ad.jp
 DOMAIN-SUFFIX,ntp-tk02.ocn.ad.jp
@@ -15770,7 +15769,7 @@ DOMAIN,ntp.tencent.com
 DOMAIN,ntp.time.nl
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp
 DOMAIN-SUFFIX,ntp.tut.ac.jp
-DOMAIN-SUFFIX,ntp.ufe.cz
+DOMAIN,ntp.ufe.cz
 DOMAIN,ntp0.ntp-servers.net
 DOMAIN-SUFFIX,ntp0.ring.gr.jp
 DOMAIN,ntp1.aliyun.com
@@ -17835,6 +17834,8 @@ DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
 DOMAIN-SUFFIX,qwapi.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
 DOMAIN-SUFFIX,qysg8.buzz
@@ -19869,6 +19870,7 @@ DOMAIN-SUFFIX,staxus.com
 DOMAIN-SUFFIX,stc-server.com
 DOMAIN-SUFFIX,stcroixmosquito.com
 DOMAIN-SUFFIX,stcroixmosquitoproject.com
+DOMAIN,stdtime.gov.hk
 DOMAIN-SUFFIX,stealthex.io
 DOMAIN-SUFFIX,steam-api.com
 DOMAIN-SUFFIX,steam-chat.com
@@ -20675,8 +20677,12 @@ DOMAIN-SUFFIX,tildacdn.com
 DOMAIN-SUFFIX,tildacdn.net
 DOMAIN-SUFFIX,tiltbrush.com
 DOMAIN-SUFFIX,time-messenger.ru
+DOMAIN,time.chu.nrc.ca
 DOMAIN-SUFFIX,time.gov
-DOMAIN-SUFFIX,time.nrc.ca
+DOMAIN,time.hko.hk
+DOMAIN,time.nrc.ca
+DOMAIN,time.smg.gov.mo
+DOMAIN,time.ufe.cz
 DOMAIN-SUFFIX,timefxapp.com
 DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,timerbank.ru
@@ -21338,10 +21344,6 @@ DOMAIN-SUFFIX,usj.co.jp
 DOMAIN-SUFFIX,usocial.pro
 DOMAIN-SUFFIX,usvimosquito.com
 DOMAIN-SUFFIX,usvimosquitoproject.com
-DOMAIN,ut1-time.colorado.edu
-DOMAIN,utcnist.colorado.edu
-DOMAIN,utcnist2.colorado.edu
-DOMAIN,utcnist3.colorado.edu
 DOMAIN-SUFFIX,utdstc.com
 DOMAIN-SUFFIX,uug22.com
 DOMAIN-SUFFIX,uug23.com
