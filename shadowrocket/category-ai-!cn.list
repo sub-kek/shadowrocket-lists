@@ -2,12 +2,16 @@ DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com
 DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.com
@@ -15,7 +19,9 @@ DOMAIN-SUFFIX,anthropic.team
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,antspace.dev
 DOMAIN-SUFFIX,anythingllm.com
 DOMAIN,appsgenaiserver-pa.clients.google.com
@@ -203,6 +209,7 @@ DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,searchgpt.com
@@ -220,6 +227,7 @@ DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,vibes.ai
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
