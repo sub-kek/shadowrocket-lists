@@ -87,6 +87,7 @@ DOMAIN-SUFFIX,amediateka.ru
 DOMAIN-SUFFIX,amiibo.com
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api.music.apple.com
 DOMAIN,amp-api.podcasts.apple.com
@@ -1499,6 +1500,7 @@ DOMAIN-SUFFIX,rutubelist.ru
 DOMAIN-SUFFIX,rym.fm
 DOMAIN-SUFFIX,s.team
 DOMAIN-SUFFIX,saiganak.com
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN,scc-hamivideo.cdn.hinet.net
 DOMAIN,scc.ott.hinet.net
 DOMAIN-SUFFIX,scdn.co
