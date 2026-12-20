@@ -78,6 +78,7 @@ DOMAIN-SUFFIX,anticheatexpert.com
 DOMAIN-SUFFIX,apexlegends.com
 DOMAIN-SUFFIX,appeeres.com
 DOMAIN-SUFFIX,arcaea.cn
+DOMAIN-SUFFIX,arcane.com
 DOMAIN-SUFFIX,arcraiders.com
 DOMAIN-SUFFIX,arknights.com
 DOMAIN-SUFFIX,arknights.com.cn
@@ -91,6 +92,7 @@ DOMAIN-SUFFIX,astral-vector.com
 DOMAIN,avatargarenanow-a.akamaihd.net
 DOMAIN-SUFFIX,awayoutgame.com
 DOMAIN-SUFFIX,ayudanintendo.com
+DOMAIN-SUFFIX,bandletale.com
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,battlebreakers.com
 DOMAIN-SUFFIX,battlecare.net
@@ -185,6 +187,7 @@ DOMAIN,cloudsync-prod.s3.amazonaws.com
 DOMAIN-SUFFIX,cncrivals.com
 DOMAIN-SUFFIX,codm.com
 DOMAIN-SUFFIX,commandandconquer.com
+DOMAIN-SUFFIX,competetft.com
 DOMAIN-SUFFIX,conquerwithcharacter.com
 DOMAIN-SUFFIX,convrgencegame.com
 DOMAIN-SUFFIX,cowlevel.net
@@ -282,6 +285,7 @@ DOMAIN-SUFFIX,electronicarts.com
 DOMAIN-SUFFIX,electronicarts.fr
 DOMAIN-SUFFIX,embark-studios.com
 DOMAIN-SUFFIX,embark.games
+DOMAIN-SUFFIX,emea-competitiveops.com
 DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
 DOMAIN-SUFFIX,enlisted.net
@@ -391,6 +395,7 @@ DOMAIN-SUFFIX,heroesofdragonage.com
 DOMAIN-SUFFIX,heroesofthestorm.com
 DOMAIN-SUFFIX,heroesports.com
 DOMAIN-SUFFIX,herogame.com
+DOMAIN-SUFFIX,hextechmayhem.com
 DOMAIN-SUFFIX,hgto.cc
 DOMAIN-SUFFIX,highmoonstudios.com
 DOMAIN-SUFFIX,historyofdota.com
@@ -686,6 +691,8 @@ DOMAIN-SUFFIX,playhearthstone.com
 DOMAIN-SUFFIX,playnintendo.com
 DOMAIN-SUFFIX,playoverwatch.com
 DOMAIN-SUFFIX,playparagon.com
+DOMAIN-SUFFIX,playriftbound.com
+DOMAIN-SUFFIX,playruneterra.com
 DOMAIN-SUFFIX,playstation
 DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,playstation.net
@@ -754,26 +761,35 @@ DOMAIN-SUFFIX,rbxcdn.com
 DOMAIN-SUFFIX,rbxinfra.net
 DOMAIN-SUFFIX,rbxlabs.com
 DOMAIN-SUFFIX,rbxtrk.com
+DOMAIN-SUFFIX,rdatasrv.net
 DOMAIN-SUFFIX,reachthefinals.com
 DOMAIN-SUFFIX,realcybertron.com
 DOMAIN-SUFFIX,realityscan.com
 DOMAIN-SUFFIX,renovacionxboxlive.com
 DOMAIN-SUFFIX,resella.jp
 DOMAIN-SUFFIX,resellablue.com
+DOMAIN-SUFFIX,rgmerch.io
 DOMAIN-SUFFIX,rgpub.io
 DOMAIN-SUFFIX,riot-games.com
+DOMAIN-SUFFIX,riot-store.co.kr
 DOMAIN-SUFFIX,riot.com
 DOMAIN-SUFFIX,riot.net
+DOMAIN-SUFFIX,riotcdn.com
 DOMAIN-SUFFIX,riotcdn.net
+DOMAIN-SUFFIX,riotesports.com
+DOMAIN-SUFFIX,riotesportsdata.com
 DOMAIN-SUFFIX,riotforgegames.com
 DOMAIN-SUFFIX,riotgames.co.kr
 DOMAIN-SUFFIX,riotgames.com
 DOMAIN-SUFFIX,riotgames.info
+DOMAIN-SUFFIX,riotgames.io
 DOMAIN-SUFFIX,riotgames.jp
 DOMAIN-SUFFIX,riotgames.net
 DOMAIN-SUFFIX,riotgames.tv
+DOMAIN,riotgamespatcher-a.akamaihd.net
 DOMAIN-SUFFIX,riotpin.com
 DOMAIN-SUFFIX,riotpoints.com
+DOMAIN-SUFFIX,riotsports.com
 DOMAIN-SUFFIX,rmwxgame.com
 DOMAIN-SUFFIX,ro-blox.com
 DOMAIN-SUFFIX,ro.com
@@ -863,6 +879,7 @@ DOMAIN-SUFFIX,snk-corp.info
 DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 DOMAIN-SUFFIX,solidstate.com
+DOMAIN-SUFFIX,songofnunu.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 DOMAIN-SUFFIX,spearhead.kr
 DOMAIN,spectator.ppy.sh
@@ -969,8 +986,10 @@ DOMAIN-SUFFIX,taptap.io
 DOMAIN-SUFFIX,taptapdada.com
 DOMAIN-SUFFIX,tarkov.com
 DOMAIN-SUFFIX,tcfmglobal.com
+DOMAIN-SUFFIX,teamfighttactics.com
 DOMAIN-SUFFIX,teamneedforspeed.com
 DOMAIN-SUFFIX,tellmewhygame.com
+DOMAIN-SUFFIX,tellstones.com
 DOMAIN-SUFFIX,tencent-gcloud.com
 DOMAIN-SUFFIX,tencentstart.com
 DOMAIN-SUFFIX,testplus.cn
@@ -982,6 +1001,7 @@ DOMAIN-SUFFIX,tgpro.top
 DOMAIN-SUFFIX,tgprocs.net
 DOMAIN-SUFFIX,thedreadwolfrises.com
 DOMAIN-SUFFIX,thelegendarystarfy.com
+DOMAIN-SUFFIX,themageseeker.com
 DOMAIN-SUFFIX,themisweeps.com
 DOMAIN-SUFFIX,thesims.com
 DOMAIN-SUFFIX,thesims3.com
@@ -1048,6 +1068,7 @@ DOMAIN-SUFFIX,unrealtournament.com
 DOMAIN-SUFFIX,uo.com
 DOMAIN-SUFFIX,uoherald.com
 DOMAIN-SUFFIX,uplay.com
+DOMAIN-SUFFIX,valorantesports.com
 DOMAIN-SUFFIX,valve.net
 DOMAIN-SUFFIX,valvesoftware.com
 DOMAIN,videos-rockstargames-com.akamaized.net
@@ -1092,6 +1113,7 @@ DOMAIN-SUFFIX,wiisports.com
 DOMAIN-SUFFIX,wiisportsresort.com
 DOMAIN-SUFFIX,wiiugamepad.com
 DOMAIN-SUFFIX,wiivc.net
+DOMAIN-SUFFIX,wildriftesports.com
 DOMAIN-SUFFIX,winegame.net
 DOMAIN-SUFFIX,wmsj.cn
 DOMAIN-SUFFIX,wmsjsteam.com
