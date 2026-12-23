@@ -38,6 +38,10 @@ DOMAIN-SUFFIX,demonii.com
 DOMAIN-SUFFIX,demonii.si
 DOMAIN-SUFFIX,dgj055.icu
 DOMAIN,dht.bt251.com
+DOMAIN,dht.ftorrent.com
+DOMAIN,dht.libtorrent.org
+DOMAIN,dht.transmissionbt.com
+DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
 DOMAIN-SUFFIX,dler.com
 DOMAIN-SUFFIX,dler.org
 DOMAIN-SUFFIX,ehtracker.org
@@ -103,6 +107,9 @@ DOMAIN,retracker.spark-rostov.ru
 DOMAIN,retracker.telecom.by
 DOMAIN,retracker.x2k.ru
 DOMAIN,retracker01-msk-virt.corbina.net
+DOMAIN,router.bittorrent.com
+DOMAIN,router.bt.ouinet.work
+DOMAIN,router.utorrent.com
 DOMAIN-SUFFIX,searchtor.to
 DOMAIN-SUFFIX,seeders-paradise.org
 DOMAIN,seedpeer.net
