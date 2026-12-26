@@ -1022,7 +1022,7 @@ DOMAIN-SUFFIX,paywb.com
 DOMAIN-SUFFIX,paywb.ru
 DOMAIN-SUFFIX,pchome.com.tw
 DOMAIN-SUFFIX,pchomeec.tw
-DOMAIN,pchomeonline.com.tw
+DOMAIN-SUFFIX,pchomeonline.com.tw
 DOMAIN-SUFFIX,pchomepay.com.tw
 DOMAIN-SUFFIX,pcloud.tw
 DOMAIN-SUFFIX,pcstore.com.tw

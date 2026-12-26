@@ -47,8 +47,6 @@ DOMAIN-SUFFIX,airtunes.info
 DOMAIN-SUFFIX,airtunes.net
 DOMAIN-SUFFIX,albeats.com
 DOMAIN-SUFFIX,alchemysynth.com
-DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
-DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,ap0le.com
 DOMAIN-SUFFIX,aple.com
 DOMAIN-SUFFIX,aplestore.com
@@ -416,7 +414,6 @@ DOMAIN-SUFFIX,auricularesbeatsbaratosshop.com
 DOMAIN-SUFFIX,auricularesbeatsmarkt.com
 DOMAIN-SUFFIX,ausbeatsbydrdre.com
 DOMAIN-SUFFIX,axm-usercontent-apple.com
-DOMAIN,bag-cdn.itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,beatbd.com
 DOMAIN-SUFFIX,beatbydre2013.com
 DOMAIN-SUFFIX,beatbydreheadphonesonsale.com
@@ -1007,8 +1004,6 @@ DOMAIN-SUFFIX,imonsterbeats.com
 DOMAIN-SUFFIX,imovie.eu
 DOMAIN-SUFFIX,imoviegallery.com
 DOMAIN-SUFFIX,imoviestage.com
-DOMAIN,inappcheck-cn.itunes-apple.com.akadns.net
-DOMAIN,inappcheck-lb.itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,indiaipad.com
 DOMAIN-SUFFIX,insidear.cn
 DOMAIN-SUFFIX,insidemacintosh.com
@@ -1124,7 +1119,6 @@ DOMAIN-SUFFIX,ipodshop.com.au
 DOMAIN-SUFFIX,ipodtouch.co
 DOMAIN-SUFFIX,ipodtouch.com
 DOMAIN-SUFFIX,ipple.com
-DOMAIN,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,ischool.com
 DOMAIN-SUFFIX,italiabeatsbydrdre.com
 DOMAIN-SUFFIX,itools.info
@@ -1132,7 +1126,7 @@ DOMAIN-SUFFIX,itun.es
 DOMAIN-SUFFIX,itunbes.com
 DOMAIN-SUFFIX,ituneas.com
 DOMAIN-SUFFIX,itunes-apple.cn
-DOMAIN,itunes-apple.com.akadns.net
+DOMAIN-SUFFIX,itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,itunes-radio.net
 DOMAIN-SUFFIX,itunes.ca
 DOMAIN-SUFFIX,itunes.co

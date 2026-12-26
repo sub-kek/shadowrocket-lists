@@ -4,32 +4,56 @@ on:
   schedule:
     - cron: '0 20 * * *'
   workflow_dispatch:
-  
+    inputs:
+      allow_large_drop:
+        description: Allow a reviewed reduction in rules or rulesets
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: update-master-rulesets
+
 jobs:
-  build:
+  update:
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Checkout your repo
-        uses: actions/checkout@v4
-
-      - name: Download v2fly data
-        run: |
-          git clone --depth 1 https://github.com/v2fly/domain-list-community.git v2fly-data
-
-      - name: Set up Go
-        uses: actions/setup-go@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          go-version: '1.25.5'
-
-      - name: Clean old output
-        run: rm -rf shadowrocket
-
-      - name: Run generator
-        run: go run main.go
-
-      - name: Commit and push
+          ref: master
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+      - name: Check Go code
         run: |
-          git config --local user.email "subbkek@gmail.com"
-          git config --local user.name "sub-kek"
-          git add shadowrocket/ 
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update rulesets: $(date +'%Y-%m-%d')" && git push)
+          unformatted="$(gofmt -l *.go)"
+          if [ -n "$unformatted" ]; then
+            printf '%s\n' "$unformatted"
+            exit 1
+          fi
+          go vet ./...
+          go test ./...
+          go test -race ./...
+      - name: Update rulesets
+        env:
+          ALLOW_LARGE_DROP: ${{ inputs.allow_large_drop }}
+        run: go run . "--allow-large-drop=${ALLOW_LARGE_DROP:-false}"
+      - name: Commit and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A -- shadowrocket/
+          if git diff --cached --quiet -- shadowrocket/; then
+            echo 'Rulesets are already up to date.'
+            exit 0
+          fi
+
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '100521725+sub-kek@users.noreply.github.com'
+          git commit -m "Auto-update rulesets: $(date -u +%F)" -- shadowrocket/
+          gh auth setup-git --hostname github.com
+          git push origin HEAD:refs/heads/master

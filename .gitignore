@@ -1,1 +1,5 @@
-/v2fly-data
+/v2fly-data/
+/shadowrocket-lists
+/shadowrocket-lists.exe
+/shadowrocket.lock/
+/.shadowrocket-stage-*/
