@@ -42,9 +42,11 @@ DOMAIN,stats.dev.telega.info
 DOMAIN,stats.rustore.ru
 DOMAIN,stats.telega.info
 DOMAIN,stats.vk-portal.net
+DOMAIN-SUFFIX,tns-counter.ru
 DOMAIN,tracing-http.megamarket.tech
 DOMAIN,web-analytics.wildberries.ru
 DOMAIN-SUFFIX,webvisor.com
 DOMAIN-SUFFIX,webvisor.org
+DOMAIN-SUFFIX,yadro.ru
 DOMAIN-SUFFIX,yandex-metrica.ru
 DOMAIN-SUFFIX,yandexmetrica.com

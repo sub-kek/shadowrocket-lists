@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,graph-fallback.instagram.com
 DOMAIN-SUFFIX,graph.instagram.com
 DOMAIN-SUFFIX,ms.vk.com
 DOMAIN-SUFFIX,ms.vk.ru
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,pixel.facebook.com
 DOMAIN,stats.vk-portal.net
 DOMAIN,target.vk.com
