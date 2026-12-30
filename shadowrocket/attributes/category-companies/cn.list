@@ -297,6 +297,7 @@ DOMAIN-SUFFIX,dellemc.com.cn
 DOMAIN-SUFFIX,dellmobile.cn
 DOMAIN-SUFFIX,delltechnologies.com.cn
 DOMAIN,developer.microsoft.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,dg-meta.video.google.com

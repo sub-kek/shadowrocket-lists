@@ -1,6 +1,7 @@
 DOMAIN-SUFFIX,adobestats.io
 DOMAIN,analytics.mobile.yandex.net
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,appmetrica.yandex.com
@@ -18,15 +19,12 @@ DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN-SUFFIX,counter.yandex.ru
 DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN-SUFFIX,data.microsoft.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,firebase-settings.crashlytics.com
 DOMAIN,firebaselogging-pa.googleapis.com
 DOMAIN,firebaselogging.googleapis.com
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN,incoming-telemetry.thunderbird.net
 DOMAIN,incoming.telemetry.mozilla.org
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN-SUFFIX,log.dzen.ru
 DOMAIN,log.strm.yandex.ru
 DOMAIN,mc.yandex.com

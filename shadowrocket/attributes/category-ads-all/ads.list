@@ -87,12 +87,15 @@ DOMAIN-SUFFIX,adpm.app.qq.com
 DOMAIN-SUFFIX,ads-api-o.api.leiniao.com
 DOMAIN-SUFFIX,ads-api-t.my7v.com
 DOMAIN-SUFFIX,ads-api.duolingo.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN,ads-api.twitter.com
 DOMAIN,ads-gate.wildberries.ru
 DOMAIN,ads-img.mozilla.org
 DOMAIN,ads-integration.rustore.ru
 DOMAIN,ads-media.wildberries.ru
 DOMAIN-SUFFIX,ads-o.res.leiniao.com
 DOMAIN-SUFFIX,ads-pixiv.net
+DOMAIN-SUFFIX,ads-sg.tiktok.com
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,ads-union.jd.com
 DOMAIN-SUFFIX,ads-uo.api.leiniao.com
@@ -107,6 +110,7 @@ DOMAIN-SUFFIX,ads.sber.ru
 DOMAIN-SUFFIX,ads.service.kugou.com
 DOMAIN-SUFFIX,ads.sina.com
 DOMAIN-SUFFIX,ads.sohu.com
+DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ads.uc.cn
 DOMAIN-SUFFIX,ads.union.jd.com
 DOMAIN-SUFFIX,ads.unitychina.cn
@@ -212,7 +216,6 @@ DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,analytics.facebook.com
 DOMAIN,analytics.google.com
 DOMAIN,analytics.mobile.yandex.net
-DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics.vk.com
 DOMAIN,analytics.vk.ru
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
@@ -646,10 +649,6 @@ DOMAIN-SUFFIX,sbeacon.sina.com.cn
 DOMAIN-SUFFIX,sbermarketing.ru
 DOMAIN-SUFFIX,sclick.baidu.com
 DOMAIN-SUFFIX,sdkclick.mobile.sina.cn
-DOMAIN-SUFFIX,segment.com
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,segmenthub.com
-DOMAIN-SUFFIX,segmentify.com
 DOMAIN,sentry-ng.g.smailru.net
 DOMAIN-SUFFIX,sentry.d.mi.com
 DOMAIN-SUFFIX,sentry.d.xiaomi.net

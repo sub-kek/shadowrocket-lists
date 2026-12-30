@@ -2,13 +2,13 @@
   "schema_version": 1,
   "upstream": {
     "source": "v2fly-release",
-    "release": "20261229021930",
-    "sha256": "b1ec37cbfa9e5738a6e2227d81892645de0d382f1f38df46a6c3b33057dfb8dd"
+    "release": "20261229083857",
+    "sha256": "6bce5757153e28b2e8a7d6b8ab2284528c5ece78be09393ed9d19a232d2d72fc"
   },
-  "total_rulesets": 2040,
-  "total_rules": 123474,
-  "total_skipped_regex": 420,
-  "total_redundant_rules": 4892,
+  "total_rulesets": 2046,
+  "total_rules": 123659,
+  "total_skipped_regex": 425,
+  "total_redundant_rules": 4943,
   "rulesets": [
     {
       "category": "0x0",
@@ -783,12 +783,12 @@
     {
       "category": "alibaba",
       "path": "alibaba.list",
-      "bytes": 10624,
-      "sha256": "8d69eb8e1995d28c0d21cb272358eaf600769c5f22f9fe2887b76661d2c9955c",
-      "rules": 377,
+      "bytes": 10704,
+      "sha256": "0f3d0cceb7483162eb3dac606e4e34bbf044f053e26aed20dafb6339cc127b9b",
+      "rules": 379,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 377,
+        "DOMAIN-SUFFIX": 379,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -839,12 +839,12 @@
     {
       "category": "aliyun",
       "path": "aliyun.list",
-      "bytes": 2823,
-      "sha256": "4f29761170d9ec2e6f8df0238f46119def55cf3829e66b6fe26979631223b736",
-      "rules": 82,
+      "bytes": 2903,
+      "sha256": "990c380896b0487cc9827189538bacd201743948900a27aac6e50d577425c949",
+      "rules": 84,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 82,
+        "DOMAIN-SUFFIX": 84,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -867,12 +867,12 @@
     {
       "category": "alphabet",
       "path": "alphabet.list",
-      "bytes": 23945,
-      "sha256": "8195c547bb7ee9b38c86f0e7af976002f017750d89a144696b1aa617083316c4",
-      "rules": 876,
+      "bytes": 23969,
+      "sha256": "9cff76587b448575a40f9e7fba6f21bff72ef914f856cc82b1401f688c04a305",
+      "rules": 877,
       "rule_counts": {
         "DOMAIN": 19,
-        "DOMAIN-SUFFIX": 857,
+        "DOMAIN-SUFFIX": 858,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 2,
@@ -1324,7 +1324,7 @@
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 242
+      "redundant_rules": 243
     },
     {
       "category": "appledaily",
@@ -2184,11 +2184,11 @@
       "category": "apple",
       "attribute": "cn",
       "path": "attributes/apple/cn.list",
-      "bytes": 9666,
-      "sha256": "e8813a415950b0094f2c813466d5b27436d40dbab8b70ec78a51df3ed2cbc6f4",
-      "rules": 304,
+      "bytes": 9702,
+      "sha256": "9fd3aa14749ee1c958bf27d379fc8a558972bf359dee298bd8332f1edf7b919d",
+      "rules": 305,
       "rule_counts": {
-        "DOMAIN": 242,
+        "DOMAIN": 243,
         "DOMAIN-SUFFIX": 62,
         "DOMAIN-KEYWORD": 0
       },
@@ -2319,11 +2319,11 @@
       "category": "azure",
       "attribute": "telemetry",
       "path": "attributes/azure/telemetry.list",
-      "bytes": 129,
-      "sha256": "158a02d75595761f8b73a509b8372bd8b78303ac60c7e01801e9935310162bb1",
-      "rules": 3,
+      "bytes": 44,
+      "sha256": "f9e1fba58912794f610347e44de13128bb7df9bc656a0640c4c315fe3775c472",
+      "rules": 1,
       "rule_counts": {
-        "DOMAIN": 2,
+        "DOMAIN": 0,
         "DOMAIN-SUFFIX": 1,
         "DOMAIN-KEYWORD": 0
       },
@@ -2574,27 +2574,27 @@
       "category": "bytedance",
       "attribute": "!cn",
       "path": "attributes/bytedance/!cn.list",
-      "bytes": 1593,
-      "sha256": "6e214ac2f7729ab822d01ed03245a1f5da8f258f09c59ba18844f22193e758c9",
-      "rules": 53,
+      "bytes": 1652,
+      "sha256": "a868b0700564a0a262e6db5f7f6cf7b597b19e36d1f5581f2e02da569924396b",
+      "rules": 55,
       "rule_counts": {
         "DOMAIN": 6,
-        "DOMAIN-SUFFIX": 47,
+        "DOMAIN-SUFFIX": 49,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 1
+      "redundant_rules": 5
     },
     {
       "category": "bytedance",
       "attribute": "ads",
       "path": "attributes/bytedance/ads.list",
-      "bytes": 1489,
-      "sha256": "26a8a5018cd5d7ee5ccc999c49a8b0b8e69e80d3dd98d4ac160759cb378bf563",
-      "rules": 44,
+      "bytes": 1548,
+      "sha256": "1c79a41ee99ce9a64d11149f6744493937dced08c82bfabb227c56f0c9ab87ba",
+      "rules": 46,
       "rule_counts": {
         "DOMAIN": 15,
-        "DOMAIN-SUFFIX": 29,
+        "DOMAIN-SUFFIX": 31,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -2604,12 +2604,12 @@
       "category": "bytedance",
       "attribute": "telemetry",
       "path": "attributes/bytedance/telemetry.list",
-      "bytes": 389,
-      "sha256": "b63f55e9aef55086b7a8a50a9a5bcd802e8615d721deecbce91ebfaf96ba132d",
-      "rules": 12,
+      "bytes": 462,
+      "sha256": "beae5e368aa15bab45894d21a1321b4df8023ade2994ec8831e699bc9abb2cdb",
+      "rules": 14,
       "rule_counts": {
         "DOMAIN": 8,
-        "DOMAIN-SUFFIX": 4,
+        "DOMAIN-SUFFIX": 6,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -2694,12 +2694,12 @@
       "category": "category-ads-all",
       "attribute": "!cn",
       "path": "attributes/category-ads-all/!cn.list",
-      "bytes": 100,
-      "sha256": "2b1bd70261ff10352e54d42fc52a83691b14d57eebe6dc099863425177235e52",
-      "rules": 3,
+      "bytes": 159,
+      "sha256": "ec2b5805d379ec8ad9c12ff434d35ea4d184a526522908ff1caae2935688dff8",
+      "rules": 5,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 3,
+        "DOMAIN-SUFFIX": 5,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -2709,12 +2709,12 @@
       "category": "category-ads-all",
       "attribute": "ads",
       "path": "attributes/category-ads-all/ads.list",
-      "bytes": 24324,
-      "sha256": "e4c1c553fbda77a26841e7723c792f1c2feed832840578c34091a68cbea970d4",
-      "rules": 790,
+      "bytes": 24301,
+      "sha256": "3e3db45180141448c59f87de17184d1eb4637dc4462a32064029c566dcb01989",
+      "rules": 789,
       "rule_counts": {
-        "DOMAIN": 161,
-        "DOMAIN-SUFFIX": 629,
+        "DOMAIN": 162,
+        "DOMAIN-SUFFIX": 627,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 1,
@@ -2739,12 +2739,12 @@
       "category": "category-ads-and-telemetry",
       "attribute": "!cn",
       "path": "attributes/category-ads-and-telemetry/!cn.list",
-      "bytes": 100,
-      "sha256": "2b1bd70261ff10352e54d42fc52a83691b14d57eebe6dc099863425177235e52",
-      "rules": 3,
+      "bytes": 232,
+      "sha256": "80e18ec35221d2a22b9e30cb5870ac8727c206a2ec8dd7c65e57f0c8cd693874",
+      "rules": 7,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 3,
+        "DOMAIN-SUFFIX": 7,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -2754,12 +2754,12 @@
       "category": "category-ads-and-telemetry",
       "attribute": "ads",
       "path": "attributes/category-ads-and-telemetry/ads.list",
-      "bytes": 23122,
-      "sha256": "4bdbaaf13dc4a075391953a0ec5dbe422d95694c0470e82095a3d8fbd16fabc5",
-      "rules": 746,
+      "bytes": 23317,
+      "sha256": "271487b762a080e206efeae23170a6fd0c7522ce555a1db16620790a35ce1e9b",
+      "rules": 753,
       "rule_counts": {
-        "DOMAIN": 161,
-        "DOMAIN-SUFFIX": 585,
+        "DOMAIN": 162,
+        "DOMAIN-SUFFIX": 591,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 1,
@@ -2784,12 +2784,12 @@
       "category": "category-ads-and-telemetry",
       "attribute": "telemetry",
       "path": "attributes/category-ads-and-telemetry/telemetry.list",
-      "bytes": 8074,
-      "sha256": "0013d41154343c9978a2491bab451d9b187e12be9ca2e4b33be58851c45d5c40",
-      "rules": 240,
+      "bytes": 8109,
+      "sha256": "d74c5d10790d87eaaabc76dedb1be37a51fcf56a3524e9e693f65137502d4135",
+      "rules": 242,
       "rule_counts": {
         "DOMAIN": 67,
-        "DOMAIN-SUFFIX": 173,
+        "DOMAIN-SUFFIX": 175,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -2799,12 +2799,12 @@
       "category": "category-ads",
       "attribute": "!cn",
       "path": "attributes/category-ads/!cn.list",
-      "bytes": 100,
-      "sha256": "2b1bd70261ff10352e54d42fc52a83691b14d57eebe6dc099863425177235e52",
-      "rules": 3,
+      "bytes": 159,
+      "sha256": "ec2b5805d379ec8ad9c12ff434d35ea4d184a526522908ff1caae2935688dff8",
+      "rules": 5,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 3,
+        "DOMAIN-SUFFIX": 5,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -2814,12 +2814,12 @@
       "category": "category-ads",
       "attribute": "ads",
       "path": "attributes/category-ads/ads.list",
-      "bytes": 23122,
-      "sha256": "4bdbaaf13dc4a075391953a0ec5dbe422d95694c0470e82095a3d8fbd16fabc5",
-      "rules": 746,
+      "bytes": 23208,
+      "sha256": "fe69bdb65c12b99e926337415e3c625a521c0664de9de3b98d5750b178327825",
+      "rules": 749,
       "rule_counts": {
-        "DOMAIN": 161,
-        "DOMAIN-SUFFIX": 585,
+        "DOMAIN": 162,
+        "DOMAIN-SUFFIX": 587,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 1,
@@ -3069,27 +3069,27 @@
       "category": "category-cn-expat",
       "attribute": "!cn",
       "path": "attributes/category-cn-expat/!cn.list",
-      "bytes": 12390,
-      "sha256": "fc1d5a0143c0cc03ab3cdc4f4f0f78e07ceec5a7465fce3353908ff1ff6d515d",
-      "rules": 383,
+      "bytes": 12449,
+      "sha256": "0e88032acf3f1388d5f13aeb29ed5ee5585ceac5fb4b77b549ee29af3307cdbd",
+      "rules": 385,
       "rule_counts": {
         "DOMAIN": 9,
-        "DOMAIN-SUFFIX": 374,
+        "DOMAIN-SUFFIX": 376,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 3
+      "redundant_rules": 7
     },
     {
       "category": "category-cn-expat",
       "attribute": "ads",
       "path": "attributes/category-cn-expat/ads.list",
-      "bytes": 100,
-      "sha256": "2b1bd70261ff10352e54d42fc52a83691b14d57eebe6dc099863425177235e52",
-      "rules": 3,
+      "bytes": 159,
+      "sha256": "ec2b5805d379ec8ad9c12ff434d35ea4d184a526522908ff1caae2935688dff8",
+      "rules": 5,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 3,
+        "DOMAIN-SUFFIX": 5,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -3099,12 +3099,12 @@
       "category": "category-cn-expat",
       "attribute": "telemetry",
       "path": "attributes/category-cn-expat/telemetry.list",
-      "bytes": 34,
-      "sha256": "55922be4dc324608518930c2964a239ed2bea8ebef2f3a7bb209cdbed55faa7a",
-      "rules": 1,
+      "bytes": 107,
+      "sha256": "da6150ce516851967756a8f60154bb4d8551393e737c1965d2d4fab98dee053b",
+      "rules": 3,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 1,
+        "DOMAIN-SUFFIX": 3,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -3159,11 +3159,11 @@
       "category": "category-companies",
       "attribute": "cn",
       "path": "attributes/category-companies/cn.list",
-      "bytes": 26575,
-      "sha256": "7fe03a4282c4d0db873db95db79c1dbeca3f525bd4f94222c761a849353753b7",
-      "rules": 845,
+      "bytes": 26611,
+      "sha256": "3c7fc2dbc87496dabe4dc30bd49067518dfbaefe90a1931c48360c51388969d3",
+      "rules": 846,
       "rule_counts": {
-        "DOMAIN": 512,
+        "DOMAIN": 513,
         "DOMAIN-SUFFIX": 333,
         "DOMAIN-KEYWORD": 0
       },
@@ -3174,12 +3174,27 @@
       "category": "category-companies",
       "attribute": "telemetry",
       "path": "attributes/category-companies/telemetry.list",
-      "bytes": 2064,
-      "sha256": "982a86a7f927416d4f20222fb9de7baa800b354db79d670fd68b464991a05b09",
-      "rules": 63,
+      "bytes": 1979,
+      "sha256": "fbe470a1767627b02f67280ba08f5327c7679674d61c02866732ae625e3df2fd",
+      "rules": 61,
       "rule_counts": {
-        "DOMAIN": 33,
+        "DOMAIN": 31,
         "DOMAIN-SUFFIX": 30,
+        "DOMAIN-KEYWORD": 0
+      },
+      "skipped_regex": 0,
+      "redundant_rules": 0
+    },
+    {
+      "category": "category-container",
+      "attribute": "cn",
+      "path": "attributes/category-container/cn.list",
+      "bytes": 25,
+      "sha256": "6cbdafe8557d3fed453f967f2d6af528867ecd422c51ad98e99a06d1ac38f592",
+      "rules": 1,
+      "rule_counts": {
+        "DOMAIN": 0,
+        "DOMAIN-SUFFIX": 1,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -3264,12 +3279,12 @@
       "category": "category-dev",
       "attribute": "cn",
       "path": "attributes/category-dev/cn.list",
-      "bytes": 811,
-      "sha256": "7ad95043ee4bdf82cedcef01f21a6e0f130bf56cd0119aa20b1f668a0388f359",
-      "rules": 25,
+      "bytes": 836,
+      "sha256": "f402ada94b937fc1f85acc698a23bd1234069d661d1577456b95a15bf2fee1bc",
+      "rules": 26,
       "rule_counts": {
         "DOMAIN": 16,
-        "DOMAIN-SUFFIX": 9,
+        "DOMAIN-SUFFIX": 10,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -3279,11 +3294,11 @@
       "category": "category-dev",
       "attribute": "telemetry",
       "path": "attributes/category-dev/telemetry.list",
-      "bytes": 556,
-      "sha256": "a2010fbf277c5af6f5d889fb9eebe3325d3803a04e3cb2bf26a2bf609e7777e5",
-      "rules": 14,
+      "bytes": 603,
+      "sha256": "410fcdbc09ffa736e913968254244a5826bbc544bd8aa3932182ccffab97c032",
+      "rules": 16,
       "rule_counts": {
-        "DOMAIN": 9,
+        "DOMAIN": 11,
         "DOMAIN-SUFFIX": 5,
         "DOMAIN-KEYWORD": 0
       },
@@ -3438,18 +3453,18 @@
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 1
+      "redundant_rules": 5
     },
     {
       "category": "category-entertainment",
       "attribute": "ads",
       "path": "attributes/category-entertainment/ads.list",
-      "bytes": 298,
-      "sha256": "58af1d67caeb8f56cdf5110d7a6c110cf192287b86b93015d7e232189e7c7e2b",
-      "rules": 9,
+      "bytes": 357,
+      "sha256": "e1f8d1b3d8a419bbac30ae2a62b2b0bf610dfe183e83b0716d69bb587b086b05",
+      "rules": 11,
       "rule_counts": {
         "DOMAIN": 4,
-        "DOMAIN-SUFFIX": 5,
+        "DOMAIN-SUFFIX": 7,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -3474,12 +3489,12 @@
       "category": "category-entertainment",
       "attribute": "telemetry",
       "path": "attributes/category-entertainment/telemetry.list",
-      "bytes": 131,
-      "sha256": "677e27704bdbdd80007ff709c8d2659ec3e0e0f3b848a61936a9a4bd4295885c",
-      "rules": 4,
+      "bytes": 204,
+      "sha256": "bc873ae429b7f477d2e0288f6167dc93a33db9dda2a0355ddf47eb2847ca98cf",
+      "rules": 6,
       "rule_counts": {
         "DOMAIN": 2,
-        "DOMAIN-SUFFIX": 2,
+        "DOMAIN-SUFFIX": 4,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -4059,11 +4074,11 @@
       "category": "category-social-media-!cn",
       "attribute": "ads",
       "path": "attributes/category-social-media-!cn/ads.list",
-      "bytes": 589,
-      "sha256": "cd0ce78cce9e4a7dca6a83495d2b75534a288bdb9028fd446cc1f7a749038776",
-      "rules": 22,
+      "bytes": 616,
+      "sha256": "07bd578c0f7a37b345055fcea7f7b0c39fd2d92a7b574ac67453c0ee257eda6b",
+      "rules": 23,
       "rule_counts": {
-        "DOMAIN": 10,
+        "DOMAIN": 11,
         "DOMAIN-SUFFIX": 12,
         "DOMAIN-KEYWORD": 0
       },
@@ -4179,12 +4194,12 @@
       "category": "category-telemetry",
       "attribute": "!cn",
       "path": "attributes/category-telemetry/!cn.list",
-      "bytes": 34,
-      "sha256": "55922be4dc324608518930c2964a239ed2bea8ebef2f3a7bb209cdbed55faa7a",
-      "rules": 1,
+      "bytes": 107,
+      "sha256": "da6150ce516851967756a8f60154bb4d8551393e737c1965d2d4fab98dee053b",
+      "rules": 3,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 1,
+        "DOMAIN-SUFFIX": 3,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -4194,12 +4209,12 @@
       "category": "category-telemetry",
       "attribute": "ads",
       "path": "attributes/category-telemetry/ads.list",
-      "bytes": 6570,
-      "sha256": "03b791ebc3843afdc28faafaf72e747ca9899f625ddded3d6ac2cb7a66492919",
-      "rules": 198,
+      "bytes": 6679,
+      "sha256": "1ea99d7cf5dd251f7c17bea3c1c0850586ad8f3a153a90887a9e7a2c1be2d80a",
+      "rules": 202,
       "rule_counts": {
         "DOMAIN": 52,
-        "DOMAIN-SUFFIX": 146,
+        "DOMAIN-SUFFIX": 150,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -4224,12 +4239,12 @@
       "category": "category-telemetry",
       "attribute": "telemetry",
       "path": "attributes/category-telemetry/telemetry.list",
-      "bytes": 8040,
-      "sha256": "34cee3b24fe20090a241c50eb12844903aa53e198b25a17d97a661a0f8e90b55",
-      "rules": 239,
+      "bytes": 8075,
+      "sha256": "15d244e1e22b6ab5ba5b0cc771546ad8fc8b4640454f61d66e45edacbe0ac93a",
+      "rules": 241,
       "rule_counts": {
         "DOMAIN": 66,
-        "DOMAIN-SUFFIX": 173,
+        "DOMAIN-SUFFIX": 175,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -5058,18 +5073,18 @@
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 1
+      "redundant_rules": 5
     },
     {
       "category": "geolocation-!cn",
       "attribute": "ads",
       "path": "attributes/geolocation-!cn/ads.list",
-      "bytes": 8819,
-      "sha256": "9c2ec4beede80655a6ef8af08d4cbd075286311d46d249257104aea7cf8c8c06",
-      "rules": 301,
+      "bytes": 8905,
+      "sha256": "7f43f11796561e0eee67cf9a4a9ef0d94587e021e3bc4ae01161fa95893f75fa",
+      "rules": 304,
       "rule_counts": {
-        "DOMAIN": 134,
-        "DOMAIN-SUFFIX": 167,
+        "DOMAIN": 135,
+        "DOMAIN-SUFFIX": 169,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -5079,11 +5094,11 @@
       "category": "geolocation-!cn",
       "attribute": "cn",
       "path": "attributes/geolocation-!cn/cn.list",
-      "bytes": 34576,
-      "sha256": "acf3d2846c4ad741edb526a7d9007441c272a3d5d604c6684f25e63f977b8fd3",
-      "rules": 1121,
+      "bytes": 34612,
+      "sha256": "8cb105a299e5bb986225551b01ec85b6ab03f39be2229e49b71d9a8da10aab92",
+      "rules": 1122,
       "rule_counts": {
-        "DOMAIN": 535,
+        "DOMAIN": 536,
         "DOMAIN-SUFFIX": 586,
         "DOMAIN-KEYWORD": 0
       },
@@ -5094,12 +5109,12 @@
       "category": "geolocation-!cn",
       "attribute": "telemetry",
       "path": "attributes/geolocation-!cn/telemetry.list",
-      "bytes": 3150,
-      "sha256": "3f5b29674db185aefb804403f6bab1687cb1085ca18ef2d06f515bbcf761fb99",
-      "rules": 94,
+      "bytes": 3185,
+      "sha256": "f8a462e77b9722d7559ad0f4f8c396ef3a1cd16789e82a2865025c90732f199a",
+      "rules": 96,
       "rule_counts": {
         "DOMAIN": 51,
-        "DOMAIN-SUFFIX": 43,
+        "DOMAIN-SUFFIX": 45,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -6234,11 +6249,11 @@
       "category": "microsoft",
       "attribute": "telemetry",
       "path": "attributes/microsoft/telemetry.list",
-      "bytes": 648,
-      "sha256": "935cdc0e0f00410cc69370a85dccb2e49cb380d03fc5fcd3874a8268d95a3c1a",
-      "rules": 17,
+      "bytes": 563,
+      "sha256": "626ef04b495950dead5a93c4873eb44468876c48984cd577f1376273c67cdb48",
+      "rules": 15,
       "rule_counts": {
-        "DOMAIN": 6,
+        "DOMAIN": 4,
         "DOMAIN-SUFFIX": 11,
         "DOMAIN-KEYWORD": 0
       },
@@ -7116,6 +7131,21 @@
       "redundant_rules": 0
     },
     {
+      "category": "roborock",
+      "attribute": "cn",
+      "path": "attributes/roborock/cn.list",
+      "bytes": 52,
+      "sha256": "a98760e05b9f9caa639353280658f636d29f4a7d1a1a82d8a079fd046962c89b",
+      "rules": 2,
+      "rule_counts": {
+        "DOMAIN": 0,
+        "DOMAIN-SUFFIX": 2,
+        "DOMAIN-KEYWORD": 0
+      },
+      "skipped_regex": 0,
+      "redundant_rules": 0
+    },
+    {
       "category": "rostelecom",
       "attribute": "ads",
       "path": "attributes/rostelecom/ads.list",
@@ -7803,18 +7833,33 @@
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 1
+      "redundant_rules": 5
     },
     {
       "category": "tiktok",
       "attribute": "ads",
       "path": "attributes/tiktok/ads.list",
-      "bytes": 35,
-      "sha256": "dac70d63afd7279c526fd39691f31f440469d3e9ae26ed174c04e207b2bc76b8",
-      "rules": 1,
+      "bytes": 94,
+      "sha256": "28e2cf50867f65304759293e4f52adf737134727788cb8bae225d5e1805033fa",
+      "rules": 3,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 1,
+        "DOMAIN-SUFFIX": 3,
+        "DOMAIN-KEYWORD": 0
+      },
+      "skipped_regex": 0,
+      "redundant_rules": 0
+    },
+    {
+      "category": "tiktok",
+      "attribute": "telemetry",
+      "path": "attributes/tiktok/telemetry.list",
+      "bytes": 73,
+      "sha256": "bd9fdc11747b6758fe9e2406ae745b24efdc21a8dbc2d7d18248ee96016a3cfd",
+      "rules": 2,
+      "rule_counts": {
+        "DOMAIN": 0,
+        "DOMAIN-SUFFIX": 2,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -7839,11 +7884,11 @@
       "category": "twitter",
       "attribute": "ads",
       "path": "attributes/twitter/ads.list",
-      "bytes": 64,
-      "sha256": "93e1a427ede1eaaf3e9e564a005775da3296c77afa1e264043d46b638337f384",
-      "rules": 2,
+      "bytes": 91,
+      "sha256": "f973ac71e39bfc61f6c4d319dfaed1170e5478c382710d575ea05117fddabaaf",
+      "rules": 3,
       "rule_counts": {
-        "DOMAIN": 1,
+        "DOMAIN": 2,
         "DOMAIN-SUFFIX": 1,
         "DOMAIN-KEYWORD": 0
       },
@@ -8211,14 +8256,29 @@
       "redundant_rules": 0
     },
     {
+      "category": "wordpress",
+      "attribute": "telemetry",
+      "path": "attributes/wordpress/telemetry.list",
+      "bytes": 47,
+      "sha256": "1dbad137b4ae560318a5b6e57bb540bc179238411b2bdbfa66b59d18a2557ccc",
+      "rules": 2,
+      "rule_counts": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 0,
+        "DOMAIN-KEYWORD": 0
+      },
+      "skipped_regex": 0,
+      "redundant_rules": 0
+    },
+    {
       "category": "x",
       "attribute": "ads",
       "path": "attributes/x/ads.list",
-      "bytes": 64,
-      "sha256": "93e1a427ede1eaaf3e9e564a005775da3296c77afa1e264043d46b638337f384",
-      "rules": 2,
+      "bytes": 91,
+      "sha256": "f973ac71e39bfc61f6c4d319dfaed1170e5478c382710d575ea05117fddabaaf",
+      "rules": 3,
       "rule_counts": {
-        "DOMAIN": 1,
+        "DOMAIN": 2,
         "DOMAIN-SUFFIX": 1,
         "DOMAIN-KEYWORD": 0
       },
@@ -8802,16 +8862,16 @@
     {
       "category": "azure",
       "path": "azure.list",
-      "bytes": 4647,
-      "sha256": "484ce880b4c3acdc789e58626ab93d637e78c67cffeb0d5761b68c4c85bbb8d1",
-      "rules": 151,
+      "bytes": 4704,
+      "sha256": "b2de7ea2217167a0c66ea3b55431fd4afb3dee51117f029176ca5eb5e8556e14",
+      "rules": 153,
       "rule_counts": {
         "DOMAIN": 2,
-        "DOMAIN-SUFFIX": 149,
+        "DOMAIN-SUFFIX": 151,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 3
+      "redundant_rules": 1
     },
     {
       "category": "b3log",
@@ -8844,12 +8904,12 @@
     {
       "category": "baidu",
       "path": "baidu.list",
-      "bytes": 2145,
-      "sha256": "e9531388055458c2dec7a3d9480d862866631f8c13c18b26e9ac178cb09ff4ac",
-      "rules": 82,
+      "bytes": 2249,
+      "sha256": "6a1c50479db090f4c2368aaaa5a75fec9900af42f49d9d3bb1eb05608696b78f",
+      "rules": 86,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 82,
+        "DOMAIN-SUFFIX": 86,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -9810,16 +9870,16 @@
     {
       "category": "bytedance",
       "path": "bytedance.list",
-      "bytes": 26521,
-      "sha256": "c64b7b3d41195c6fac07200310864b88132f9957abe959cf53cb4f6fff315095",
-      "rules": 922,
+      "bytes": 26606,
+      "sha256": "ca156ef18347b374736ce18425236ab69f198b964fa5d5c39f4848cfa8d21241",
+      "rules": 925,
       "rule_counts": {
         "DOMAIN": 6,
-        "DOMAIN-SUFFIX": 916,
+        "DOMAIN-SUFFIX": 919,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 27
+      "redundant_rules": 31
     },
     {
       "category": "c-span",
@@ -10034,30 +10094,30 @@
     {
       "category": "category-ads-all",
       "path": "category-ads-all.list",
-      "bytes": 27658,
-      "sha256": "ff1431d5b428a7a5ead124c9dcc97139f2a9595d847c1228deed86deb23aa477",
-      "rules": 910,
+      "bytes": 27551,
+      "sha256": "2a6c887cf4dd37eaed3f706f7105586b127247e9b8bd5bbf74de3a1aee41ba4a",
+      "rules": 904,
       "rule_counts": {
-        "DOMAIN": 155,
-        "DOMAIN-SUFFIX": 755,
-        "DOMAIN-KEYWORD": 0
-      },
-      "skipped_regex": 1,
-      "redundant_rules": 7
-    },
-    {
-      "category": "category-ads-and-telemetry",
-      "path": "category-ads-and-telemetry.list",
-      "bytes": 27783,
-      "sha256": "1a9cb502046d649486c0c08325e07400ebec62be381e47a1b5bb165ada0f7ffd",
-      "rules": 900,
-      "rule_counts": {
-        "DOMAIN": 176,
-        "DOMAIN-SUFFIX": 724,
+        "DOMAIN": 163,
+        "DOMAIN-SUFFIX": 741,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 1,
       "redundant_rules": 0
+    },
+    {
+      "category": "category-ads-and-telemetry",
+      "path": "category-ads-and-telemetry.list",
+      "bytes": 28171,
+      "sha256": "f2281cde540a4f74c91ba7a7c12b104c8849e99083a008ed1843d547fa5a20e9",
+      "rules": 917,
+      "rule_counts": {
+        "DOMAIN": 170,
+        "DOMAIN-SUFFIX": 747,
+        "DOMAIN-KEYWORD": 0
+      },
+      "skipped_regex": 1,
+      "redundant_rules": 7
     },
     {
       "category": "category-ads-ir",
@@ -10076,11 +10136,11 @@
     {
       "category": "category-ads",
       "path": "category-ads.list",
-      "bytes": 26268,
-      "sha256": "66506313acfdc73ea433211af264effa3069173dd2ee7d20f9f52da606d7e9a6",
-      "rules": 857,
+      "bytes": 26291,
+      "sha256": "07cdc610ac504aedbe60c982a794b772293a6e05c5115f06b5719cc38a6215f5",
+      "rules": 858,
       "rule_counts": {
-        "DOMAIN": 162,
+        "DOMAIN": 163,
         "DOMAIN-SUFFIX": 695,
         "DOMAIN-KEYWORD": 0
       },
@@ -10090,12 +10150,12 @@
     {
       "category": "category-ai-!cn",
       "path": "category-ai-!cn.list",
-      "bytes": 7759,
-      "sha256": "8436bf35911edb0ed7e0546f283f36b0c835095a71e3c10917291460ba513f2c",
-      "rules": 255,
+      "bytes": 7783,
+      "sha256": "8fa3d46ca26dfc2175eb68b13e9486b7b636655fbb2a95b03f22f8b33b6d2fb3",
+      "rules": 256,
       "rule_counts": {
         "DOMAIN": 55,
-        "DOMAIN-SUFFIX": 200,
+        "DOMAIN-SUFFIX": 201,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 1,
@@ -10104,12 +10164,12 @@
     {
       "category": "category-ai-chat-!cn",
       "path": "category-ai-chat-!cn.list",
-      "bytes": 7759,
-      "sha256": "8436bf35911edb0ed7e0546f283f36b0c835095a71e3c10917291460ba513f2c",
-      "rules": 255,
+      "bytes": 7783,
+      "sha256": "8fa3d46ca26dfc2175eb68b13e9486b7b636655fbb2a95b03f22f8b33b6d2fb3",
+      "rules": 256,
       "rule_counts": {
         "DOMAIN": 55,
-        "DOMAIN-SUFFIX": 200,
+        "DOMAIN-SUFFIX": 201,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 1,
@@ -10118,12 +10178,12 @@
     {
       "category": "category-ai-cn",
       "path": "category-ai-cn.list",
-      "bytes": 3807,
-      "sha256": "43b00e717a757707f2f7b74695eac897f43c9e4103a71cbfa89d60c03d239765",
-      "rules": 140,
+      "bytes": 4005,
+      "sha256": "b22bd174b5e339667798088fdc9ab9550473a479445c4f77cf7acc8d2429efa5",
+      "rules": 147,
       "rule_counts": {
         "DOMAIN": 2,
-        "DOMAIN-SUFFIX": 138,
+        "DOMAIN-SUFFIX": 145,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10384,16 +10444,16 @@
     {
       "category": "category-cn-expat",
       "path": "category-cn-expat.list",
-      "bytes": 12390,
-      "sha256": "fc1d5a0143c0cc03ab3cdc4f4f0f78e07ceec5a7465fce3353908ff1ff6d515d",
-      "rules": 383,
+      "bytes": 12449,
+      "sha256": "0e88032acf3f1388d5f13aeb29ed5ee5585ceac5fb4b77b549ee29af3307cdbd",
+      "rules": 385,
       "rule_counts": {
         "DOMAIN": 9,
-        "DOMAIN-SUFFIX": 374,
+        "DOMAIN-SUFFIX": 376,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 3
+      "redundant_rules": 7
     },
     {
       "category": "category-collaborate-cn",
@@ -10426,16 +10486,16 @@
     {
       "category": "category-companies",
       "path": "category-companies.list",
-      "bytes": 220703,
-      "sha256": "2f1e90214cedd87ea97c2e719a5d3a1f233b23fe711eff5fa034400f1d9cd40b",
-      "rules": 7588,
+      "bytes": 220859,
+      "sha256": "5f3421e95527a6420eea61c9d51f28987c3321873dae2e015cdd6dbfc7f862e2",
+      "rules": 7594,
       "rule_counts": {
         "DOMAIN": 53,
-        "DOMAIN-SUFFIX": 7535,
+        "DOMAIN-SUFFIX": 7541,
         "DOMAIN-KEYWORD": 0
       },
-      "skipped_regex": 6,
-      "redundant_rules": 673
+      "skipped_regex": 7,
+      "redundant_rules": 672
     },
     {
       "category": "category-consent-management",
@@ -10454,12 +10514,12 @@
     {
       "category": "category-container",
       "path": "category-container.list",
-      "bytes": 232,
-      "sha256": "77991b7174e79dd9f4e7b5ca3dc4994863c5f0465bebd6baea41b8dfd70342fd",
-      "rules": 9,
+      "bytes": 257,
+      "sha256": "65f7d7458f22644c30ad6449cbda5da0a05c86ec5f5a08327ff74a74108b9a89",
+      "rules": 10,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 9,
+        "DOMAIN-SUFFIX": 10,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 1,
@@ -10468,12 +10528,12 @@
     {
       "category": "category-cryptocurrency",
       "path": "category-cryptocurrency.list",
-      "bytes": 6810,
-      "sha256": "9165000136bd9523a24520ce13c1354cda7c008db65c0b0f63a19759ebc7ebef",
-      "rules": 248,
+      "bytes": 6833,
+      "sha256": "fbd9968e7325b7edcf6e2a62c803bacc9a3c315b36c74c99cd7da1eac70fc9fd",
+      "rules": 249,
       "rule_counts": {
         "DOMAIN": 8,
-        "DOMAIN-SUFFIX": 240,
+        "DOMAIN-SUFFIX": 241,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10510,16 +10570,16 @@
     {
       "category": "category-dev",
       "path": "category-dev.list",
-      "bytes": 20973,
-      "sha256": "12808d47a7de23f3084a52dce76885c3d0efe62a3829b414ff1d2648c20fb076",
-      "rules": 707,
+      "bytes": 19988,
+      "sha256": "f97fd2a3a9435649e87e39951996a2de93da60f97c7c16de7921bec83eab2a68",
+      "rules": 688,
       "rule_counts": {
-        "DOMAIN": 75,
-        "DOMAIN-SUFFIX": 632,
+        "DOMAIN": 55,
+        "DOMAIN-SUFFIX": 633,
         "DOMAIN-KEYWORD": 0
       },
-      "skipped_regex": 1,
-      "redundant_rules": 28
+      "skipped_regex": 2,
+      "redundant_rules": 30
     },
     {
       "category": "category-documents-cn",
@@ -10678,12 +10738,12 @@
     {
       "category": "category-entertainment-cn",
       "path": "category-entertainment-cn.list",
-      "bytes": 23575,
-      "sha256": "1b30d96a0bba5beaeedbba978640b4e748068bfbcf66a6d812cb61b06f583cef",
-      "rules": 889,
+      "bytes": 23879,
+      "sha256": "d384c60aab9b520d95c3a1e478e0112c3a35bf92a52a0ff51a1073195e26c684",
+      "rules": 900,
       "rule_counts": {
         "DOMAIN": 12,
-        "DOMAIN-SUFFIX": 877,
+        "DOMAIN-SUFFIX": 888,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 1,
@@ -10706,16 +10766,16 @@
     {
       "category": "category-entertainment",
       "path": "category-entertainment.list",
-      "bytes": 63211,
-      "sha256": "2d8bfb856c565751a31de0421c02c160308a3e44259da4f996506e0fbef01cf0",
-      "rules": 2135,
+      "bytes": 63284,
+      "sha256": "dd8d70746be434d314df71d4694cc79ea2513d9ed3bb5a603d14899697fc5689",
+      "rules": 2138,
       "rule_counts": {
         "DOMAIN": 230,
-        "DOMAIN-SUFFIX": 1905,
+        "DOMAIN-SUFFIX": 1908,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 10,
-      "redundant_rules": 63
+      "redundant_rules": 67
     },
     {
       "category": "category-finance",
@@ -10832,12 +10892,12 @@
     {
       "category": "category-games-!cn",
       "path": "category-games-!cn.list",
-      "bytes": 27308,
-      "sha256": "9b0c5b7da9cbcf126a5c9e602761f7de3b00cb794ffa6e624c3ba00c7d72ce01",
-      "rules": 901,
+      "bytes": 27336,
+      "sha256": "fbd40ff8eda7e20ce92d5ea130cff5a4f3a9789f35014aa7d14ca6ba2d45e458",
+      "rules": 902,
       "rule_counts": {
         "DOMAIN": 95,
-        "DOMAIN-SUFFIX": 806,
+        "DOMAIN-SUFFIX": 807,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 3,
@@ -10860,12 +10920,12 @@
     {
       "category": "category-games",
       "path": "category-games.list",
-      "bytes": 35572,
-      "sha256": "023d204d94400cfe13547893ca600a6e3abc28349eb63268b2857bf0455c37d3",
-      "rules": 1210,
+      "bytes": 35600,
+      "sha256": "54b15b47488c6cfc7a85a1e4f45672f81416222a76062408594a9a9c82d053ed",
+      "rules": 1211,
       "rule_counts": {
         "DOMAIN": 97,
-        "DOMAIN-SUFFIX": 1113,
+        "DOMAIN-SUFFIX": 1114,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 4,
@@ -11504,16 +11564,16 @@
     {
       "category": "category-social-media-!cn",
       "path": "category-social-media-!cn.list",
-      "bytes": 17969,
-      "sha256": "d919a1e0c83a463a3764ecd118e316fc96eff8839c6760dfcac82697d5d580f7",
-      "rules": 608,
+      "bytes": 18019,
+      "sha256": "472a8e8fd1be8934eded63332d6b8f964cab8d81b544986c186dbb498d48d957",
+      "rules": 610,
       "rule_counts": {
         "DOMAIN": 5,
-        "DOMAIN-SUFFIX": 603,
+        "DOMAIN-SUFFIX": 605,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 18
+      "redundant_rules": 19
     },
     {
       "category": "category-social-media-cn",
@@ -11616,16 +11676,16 @@
     {
       "category": "category-telemetry",
       "path": "category-telemetry.list",
-      "bytes": 8085,
-      "sha256": "4958efaceae387b74a12240e2f5051515e24ca1fac5d33b44671bd4e51dfa447",
-      "rules": 241,
+      "bytes": 8484,
+      "sha256": "d0bc9b59335de9e43258264b68082266701c1be9f298c4af11cb0dda4101703a",
+      "rules": 258,
       "rule_counts": {
-        "DOMAIN": 66,
-        "DOMAIN-SUFFIX": 175,
+        "DOMAIN": 60,
+        "DOMAIN-SUFFIX": 198,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 0
+      "redundant_rules": 6
     },
     {
       "category": "category-tm",
@@ -12428,12 +12488,12 @@
     {
       "category": "cn",
       "path": "cn.list",
-      "bytes": 171173,
-      "sha256": "01798e3312d887d65038ea1104056432abdb1a7b352e3ada7d5e8e5e1a502bb1",
-      "rules": 6372,
+      "bytes": 171811,
+      "sha256": "a09d34acfb369630ed3f5ea506dbed892c24581bc7f76fa297d389eacf2c83de",
+      "rules": 6394,
       "rule_counts": {
         "DOMAIN": 12,
-        "DOMAIN-SUFFIX": 6360,
+        "DOMAIN-SUFFIX": 6382,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 3,
@@ -13744,12 +13804,12 @@
     {
       "category": "doubao",
       "path": "doubao.list",
-      "bytes": 920,
-      "sha256": "9b02b10f7ef564fd89b799a75b262fb75c4b22df21d30739c450d9cdd8779b77",
-      "rules": 33,
+      "bytes": 946,
+      "sha256": "b47aeb2a5753429aed44bd3d6310ce2f768d11b1dfddeef5056c6a20754cf773",
+      "rules": 34,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 33,
+        "DOMAIN-SUFFIX": 34,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -15480,26 +15540,26 @@
     {
       "category": "geolocation-!cn",
       "path": "geolocation-!cn.list",
-      "bytes": 695960,
-      "sha256": "e72bd8950e2f8c536553529d1efa2ebe0fc02b877500863d80bd1ee779f03ed5",
-      "rules": 24320,
+      "bytes": 696147,
+      "sha256": "769cf08e4c9bf2a16661c443ddfb82a627f737cb640a2932f4016444b86bead2",
+      "rules": 24327,
       "rule_counts": {
         "DOMAIN": 139,
-        "DOMAIN-SUFFIX": 24181,
+        "DOMAIN-SUFFIX": 24188,
         "DOMAIN-KEYWORD": 0
       },
-      "skipped_regex": 157,
-      "redundant_rules": 763
+      "skipped_regex": 158,
+      "redundant_rules": 769
     },
     {
       "category": "geolocation-cn",
       "path": "geolocation-cn.list",
-      "bytes": 217916,
-      "sha256": "32c4a3474195d999db9ebfe93d17db9f2bfc52775127ff5b724545af65bb534d",
-      "rules": 8148,
+      "bytes": 218739,
+      "sha256": "3b2a60756185b9a75c0d2ac5ae2c3ef773512d31a50f60e76419ac97a81d0e62",
+      "rules": 8177,
       "rule_counts": {
         "DOMAIN": 14,
-        "DOMAIN-SUFFIX": 8134,
+        "DOMAIN-SUFFIX": 8163,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 3,
@@ -15662,15 +15722,15 @@
     {
       "category": "github",
       "path": "github.list",
-      "bytes": 2371,
-      "sha256": "83ceaff92fcf9410701caee41bee32b3d6f6143f3069674b81f5651acd3d3f92",
-      "rules": 60,
+      "bytes": 1361,
+      "sha256": "658b07f85ff427f31cac1b85a6b98bd536ffb2f3252ecfdf13e8c6b71b399f8b",
+      "rules": 40,
       "rule_counts": {
-        "DOMAIN": 29,
+        "DOMAIN": 9,
         "DOMAIN-SUFFIX": 31,
         "DOMAIN-KEYWORD": 0
       },
-      "skipped_regex": 0,
+      "skipped_regex": 1,
       "redundant_rules": 4
     },
     {
@@ -15858,12 +15918,12 @@
     {
       "category": "google-deepmind",
       "path": "google-deepmind.list",
-      "bytes": 2218,
-      "sha256": "5de724fa8d6d2f63d5bad17913c60aaeedebd4d216281fcfa18e086c7e71e457",
-      "rules": 63,
+      "bytes": 2242,
+      "sha256": "947c007334f6fbe23a744de15858717274e28e8df90217444b20f229f1664eb3",
+      "rules": 64,
       "rule_counts": {
         "DOMAIN": 32,
-        "DOMAIN-SUFFIX": 31,
+        "DOMAIN-SUFFIX": 32,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -15872,12 +15932,12 @@
     {
       "category": "google-gemini",
       "path": "google-gemini.list",
-      "bytes": 2218,
-      "sha256": "5de724fa8d6d2f63d5bad17913c60aaeedebd4d216281fcfa18e086c7e71e457",
-      "rules": 63,
+      "bytes": 2242,
+      "sha256": "947c007334f6fbe23a744de15858717274e28e8df90217444b20f229f1664eb3",
+      "rules": 64,
       "rule_counts": {
         "DOMAIN": 32,
-        "DOMAIN-SUFFIX": 31,
+        "DOMAIN-SUFFIX": 32,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -15956,12 +16016,12 @@
     {
       "category": "google",
       "path": "google.list",
-      "bytes": 23690,
-      "sha256": "d795fc3aab8d1a933210be0f6248ee4971432ce05c1999e37dfd328b87d50f89",
-      "rules": 866,
+      "bytes": 23714,
+      "sha256": "1a87bc4893f750a9136ed03122137b21dd62b203fc633736faa2cf863d0e3007",
+      "rules": 867,
       "rule_counts": {
         "DOMAIN": 19,
-        "DOMAIN-SUFFIX": 847,
+        "DOMAIN-SUFFIX": 848,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 2,
@@ -16740,12 +16800,12 @@
     {
       "category": "hoyoverse",
       "path": "hoyoverse.list",
-      "bytes": 239,
-      "sha256": "a986ba9a4fd01ccb077f81f4b46680e1fea4c5c6a05adc405ce6cb66e69c67bc",
-      "rules": 8,
+      "bytes": 267,
+      "sha256": "ee14cf9d69938fddb35897275804f1e14596a836ee6c45691ad1ce22efa01ebc",
+      "rules": 9,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 8,
+        "DOMAIN-SUFFIX": 9,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -19974,16 +20034,16 @@
     {
       "category": "microsoft",
       "path": "microsoft.list",
-      "bytes": 19493,
-      "sha256": "c2729a19134a350410d1e30825e308c9907ab4f80a11b4975c5254f757961e73",
-      "rules": 641,
+      "bytes": 19580,
+      "sha256": "a146f64af64b435dd7e87fb0822557bec55d54a28af07c3b86f4756a5da0d6fd",
+      "rules": 644,
       "rule_counts": {
         "DOMAIN": 17,
-        "DOMAIN-SUFFIX": 624,
+        "DOMAIN-SUFFIX": 627,
         "DOMAIN-KEYWORD": 0
       },
-      "skipped_regex": 0,
-      "redundant_rules": 72
+      "skipped_regex": 1,
+      "redundant_rules": 70
     },
     {
       "category": "midea",
@@ -20016,12 +20076,12 @@
     {
       "category": "mihoyo",
       "path": "mihoyo.list",
-      "bytes": 636,
-      "sha256": "4ade4026f2b65cee2ce86bbd8a72cfc0ce5df61850df1077f724c59f23cbeca9",
-      "rules": 23,
+      "bytes": 664,
+      "sha256": "7cccb4a362b6ae1fe92941ee83337d9b7f961d96fdc61b2fe9dc8164751dc9f8",
+      "rules": 24,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 23,
+        "DOMAIN-SUFFIX": 24,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 1,
@@ -22830,12 +22890,12 @@
     {
       "category": "qcloud",
       "path": "qcloud.list",
-      "bytes": 7863,
-      "sha256": "8b8de1728d7a768e433cc4582e10ba07d9b16dd0113e604d8995a5adb4be6e99",
-      "rules": 287,
+      "bytes": 7928,
+      "sha256": "b67b6466f28c20bf3ab1c43bfb414567876763ae0e02d0e0cd5433f5dd118707",
+      "rules": 289,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 287,
+        "DOMAIN-SUFFIX": 289,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -23410,6 +23470,20 @@
       "rule_counts": {
         "DOMAIN": 7,
         "DOMAIN-SUFFIX": 44,
+        "DOMAIN-KEYWORD": 0
+      },
+      "skipped_regex": 0,
+      "redundant_rules": 0
+    },
+    {
+      "category": "roborock",
+      "path": "roborock.list",
+      "bytes": 301,
+      "sha256": "6c8fa942ca689fea678999ff19207b1d839c86b21b8e0b7441dbaf8a1fe73fde",
+      "rules": 11,
+      "rule_counts": {
+        "DOMAIN": 0,
+        "DOMAIN-SUFFIX": 11,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -25208,6 +25282,20 @@
       "redundant_rules": 0
     },
     {
+      "category": "suno",
+      "path": "suno.list",
+      "bytes": 45,
+      "sha256": "5b9586eb06bc822b727ef56ab99546b5d5270769b9d1264ae13d6fb5cc542713",
+      "rules": 2,
+      "rule_counts": {
+        "DOMAIN": 0,
+        "DOMAIN-SUFFIX": 2,
+        "DOMAIN-KEYWORD": 0
+      },
+      "skipped_regex": 0,
+      "redundant_rules": 0
+    },
+    {
       "category": "supercell",
       "path": "supercell.list",
       "bytes": 676,
@@ -25742,12 +25830,12 @@
     {
       "category": "tencent",
       "path": "tencent.list",
-      "bytes": 15227,
-      "sha256": "6cecf4f9e78b2739b59632fd94a79d29e11ae5955d5c3bafb169ed1cf88243a9",
-      "rules": 558,
+      "bytes": 15292,
+      "sha256": "46e5b79770744dfac0a8432f1750b38be86f02739a66d5c3cb16768df31ae2dd",
+      "rules": 560,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 558,
+        "DOMAIN-SUFFIX": 560,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -26087,7 +26175,7 @@
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 1
+      "redundant_rules": 5
     },
     {
       "category": "tilda",
@@ -26605,7 +26693,7 @@
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 0
+      "redundant_rules": 1
     },
     {
       "category": "typekit",
@@ -27977,7 +28065,7 @@
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 0
+      "redundant_rules": 2
     },
     {
       "category": "wps",
@@ -28047,7 +28135,7 @@
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
-      "redundant_rules": 0
+      "redundant_rules": 1
     },
     {
       "category": "x5",

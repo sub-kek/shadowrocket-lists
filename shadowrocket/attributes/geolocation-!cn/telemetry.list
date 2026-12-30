@@ -1,10 +1,13 @@
 DOMAIN-SUFFIX,adobestats.io
 DOMAIN-SUFFIX,akstat.io
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN,analytics.mobile.yandex.net
+DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
 DOMAIN,analytics.wildberries.ru
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,appmetrica.yandex.com
@@ -27,7 +30,6 @@ DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN-SUFFIX,counter.yandex.ru
 DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN-SUFFIX,data.microsoft.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,disney.my.sentry.io
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
@@ -36,11 +38,9 @@ DOMAIN,firebase-settings.crashlytics.com
 DOMAIN,firebaselogging-pa.googleapis.com
 DOMAIN,firebaselogging.googleapis.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN,incoming-telemetry.thunderbird.net
 DOMAIN,incoming.telemetry.mozilla.org
 DOMAIN-SUFFIX,insights-collector.gog.com
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
 DOMAIN-SUFFIX,log.dzen.ru
 DOMAIN,log.strm.yandex.ru
@@ -85,6 +85,8 @@ DOMAIN,stats.dev.telega.info
 DOMAIN,stats.rustore.ru
 DOMAIN,stats.telega.info
 DOMAIN,stats.vk-portal.net
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN-SUFFIX,telemetry.microsoft.com
 DOMAIN,update.crashlytics.com
 DOMAIN,web-analytics.wildberries.ru

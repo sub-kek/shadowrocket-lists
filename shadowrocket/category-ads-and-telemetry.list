@@ -91,12 +91,15 @@ DOMAIN-SUFFIX,adpm.app.qq.com
 DOMAIN-SUFFIX,ads-api-o.api.leiniao.com
 DOMAIN-SUFFIX,ads-api-t.my7v.com
 DOMAIN-SUFFIX,ads-api.duolingo.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN,ads-api.twitter.com
 DOMAIN,ads-gate.wildberries.ru
 DOMAIN,ads-img.mozilla.org
 DOMAIN,ads-integration.rustore.ru
 DOMAIN,ads-media.wildberries.ru
 DOMAIN-SUFFIX,ads-o.res.leiniao.com
 DOMAIN-SUFFIX,ads-pixiv.net
+DOMAIN-SUFFIX,ads-sg.tiktok.com
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,ads-union.jd.com
 DOMAIN-SUFFIX,ads-uo.api.leiniao.com
@@ -113,6 +116,7 @@ DOMAIN-SUFFIX,ads.sber.ru
 DOMAIN-SUFFIX,ads.service.kugou.com
 DOMAIN-SUFFIX,ads.sina.com
 DOMAIN-SUFFIX,ads.sohu.com
+DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ads.trafficjunky.net
 DOMAIN-SUFFIX,ads.uc.cn
 DOMAIN-SUFFIX,ads.union.jd.com
@@ -219,6 +223,7 @@ DOMAIN-SUFFIX,an.yandex.ru
 DOMAIN,analytics-adv.ozon.ru
 DOMAIN-SUFFIX,analytics-alv.google.com
 DOMAIN-SUFFIX,analytics-data.io
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN-SUFFIX,analytics.163.com
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
@@ -262,6 +267,7 @@ DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,app-measurement-cn.com
 DOMAIN-SUFFIX,app-measurement.com
 DOMAIN-SUFFIX,apple.www.letv.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,applogcdn.com
@@ -271,6 +277,7 @@ DOMAIN-SUFFIX,appmetrica.yandex.com
 DOMAIN-SUFFIX,appmetrica.yandex.net
 DOMAIN-SUFFIX,appmetrica.yandex.ru
 DOMAIN-SUFFIX,appmetrica.yango.com
+DOMAIN-SUFFIX,appsflyer.com
 DOMAIN-SUFFIX,appsflyersdk.com
 DOMAIN-SUFFIX,apptracer.ru
 DOMAIN-SUFFIX,ar.umeng.com
@@ -310,6 +317,7 @@ DOMAIN,bs.mail.ru
 DOMAIN-SUFFIX,bs.yandex.ru
 DOMAIN-SUFFIX,btrace.qq.com
 DOMAIN-SUFFIX,bugly.qq.com
+DOMAIN-SUFFIX,bugsnag.com
 DOMAIN-SUFFIX,byteadverts.com
 DOMAIN-SUFFIX,bzclk.baidu.com
 DOMAIN-SUFFIX,c-adash.m.taobao.com
@@ -374,19 +382,18 @@ DOMAIN-SUFFIX,data.mistat.india.xiaomi.com
 DOMAIN-SUFFIX,data.mistat.intl.xiaomi.com
 DOMAIN-SUFFIX,data.mistat.rus.xiaomi.com
 DOMAIN-SUFFIX,data.mistat.xiaomi.com
+DOMAIN-SUFFIX,datayi.cn
 DOMAIN-SUFFIX,dc-conf-o.api.leiniao.com
 DOMAIN-SUFFIX,dc-conf-t.api.leiniao.com
 DOMAIN-SUFFIX,dc-o.api.leiniao.com
 DOMAIN-SUFFIX,dc-t.api.leiniao.com
 DOMAIN-SUFFIX,dc-uo.api.leiniao.com
 DOMAIN-SUFFIX,dc-ut.api.leiniao.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN-SUFFIX,dc.letv.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN-SUFFIX,decide.mixpanel.com
 DOMAIN-SUFFIX,demdex.net
 DOMAIN-SUFFIX,dig.bdurl.net
-DOMAIN,disney.my.sentry.io
 DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
@@ -433,6 +440,7 @@ DOMAIN-SUFFIX,flurry.com
 DOMAIN-SUFFIX,fourier.taobao.com
 DOMAIN-SUFFIX,fout.jp
 DOMAIN-SUFFIX,fpb.sohu.com
+DOMAIN-SUFFIX,freshmarketer.com
 DOMAIN-SUFFIX,g.163.com
 DOMAIN-SUFFIX,g.click.taobao.com
 DOMAIN-SUFFIX,g.mindbox.ru
@@ -441,7 +449,10 @@ DOMAIN-SUFFIX,g3.letv.com
 DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN-SUFFIX,gdtimg.com
 DOMAIN-SUFFIX,gemini.yahoo.com
+DOMAIN-SUFFIX,getsentry.com
 DOMAIN-SUFFIX,gia.jd.com
+DOMAIN-SUFFIX,gio.ren
+DOMAIN-SUFFIX,giocdn.com
 DOMAIN-SUFFIX,gmossp-sp.jp
 DOMAIN-SUFFIX,go2.global
 DOMAIN-SUFFIX,google-analytics-cn.com
@@ -469,6 +480,9 @@ DOMAIN-SUFFIX,googlevads-cn.com
 DOMAIN-SUFFIX,gozendata.com
 DOMAIN-SUFFIX,graph-fallback.instagram.com
 DOMAIN-SUFFIX,graph.instagram.com
+DOMAIN-SUFFIX,growin.cn
+DOMAIN-SUFFIX,growingio.cn
+DOMAIN-SUFFIX,growingio.com
 DOMAIN-SUFFIX,gs.amplitude.com
 DOMAIN-SUFFIX,gs.eu.amplitude.com
 DOMAIN-SUFFIX,guanggaoad.youku.com
@@ -482,6 +496,7 @@ DOMAIN-SUFFIX,h2tcbox.baidu.com
 DOMAIN-SUFFIX,hao123union.baidu.com
 DOMAIN-SUFFIX,hm.baidu.com
 DOMAIN-SUFFIX,hmma.baidu.com
+DOMAIN-SUFFIX,hotjar.com
 DOMAIN-SUFFIX,hq-tracking.qq.com
 DOMAIN-SUFFIX,htrace.wetvinfo.com
 DOMAIN-SUFFIX,hubcloud.com.cn
@@ -505,7 +520,6 @@ DOMAIN-SUFFIX,imglnkd.com
 DOMAIN-SUFFIX,imgstat.baidu.com
 DOMAIN-SUFFIX,imp.go.sohu.com
 DOMAIN-SUFFIX,impact-ad.jp
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN,incoming-telemetry.thunderbird.net
 DOMAIN,incoming.telemetry.mozilla.org
 DOMAIN,informer.yandex.ru
@@ -537,7 +551,6 @@ DOMAIN-SUFFIX,lab.eu.amplitude.com
 DOMAIN-SUFFIX,ladsp.com
 DOMAIN-SUFFIX,leanplum.com
 DOMAIN-SUFFIX,lianmeng.360.cn
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,log-sdk.gifshow.com
 DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
 DOMAIN-SUFFIX,log-upload.mihoyo.com
@@ -565,6 +578,7 @@ DOMAIN-SUFFIX,lqc006.com
 DOMAIN-SUFFIX,lstat.youku.com
 DOMAIN-SUFFIX,lu.sogou.com
 DOMAIN-SUFFIX,lu.sogoucdn.com
+DOMAIN-SUFFIX,luckyorange.com
 DOMAIN-SUFFIX,m-adash.m.taobao.com
 DOMAIN-SUFFIX,m.aty.sohu.com
 DOMAIN-SUFFIX,mail-ads.google.com
@@ -609,6 +623,7 @@ DOMAIN-SUFFIX,monitor.music.qq.com
 DOMAIN-SUFFIX,monitor.uu.qq.com
 DOMAIN-SUFFIX,mopub.com
 DOMAIN-SUFFIX,mountain.zhidao.baidu.com
+DOMAIN-SUFFIX,mouseflow.com
 DOMAIN-SUFFIX,mpush.qq.com
 DOMAIN-SUFFIX,ms.dzen.ru
 DOMAIN-SUFFIX,ms.vk.com
@@ -630,12 +645,6 @@ DOMAIN-SUFFIX,new-aaid.umeng.com.gds.alibabadns.com
 DOMAIN,new-adv.ozon.ru
 DOMAIN-SUFFIX,nsclick.baidu.com
 DOMAIN-SUFFIX,nsclickvideo.baidu.com
-DOMAIN,o207216.ingest.sentry.io
-DOMAIN,o207216.ingest.us.sentry.io
-DOMAIN,o30969.ingest.us.sentry.io
-DOMAIN,o33249.ingest.sentry.io
-DOMAIN,o33249.ingest.us.sentry.io
-DOMAIN,o4504926511693824.ingest.sentry.io
 DOMAIN-SUFFIX,obs.mts.ru
 DOMAIN-SUFFIX,oc.umeng.com
 DOMAIN-SUFFIX,onesignal.com
@@ -738,13 +747,20 @@ DOMAIN-SUFFIX,sbeacon.sina.com.cn
 DOMAIN-SUFFIX,sbermarketing.ru
 DOMAIN-SUFFIX,sclick.baidu.com
 DOMAIN-SUFFIX,sdkclick.mobile.sina.cn
+DOMAIN-SUFFIX,segment.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segmenthub.com
+DOMAIN-SUFFIX,segmentify.com
 DOMAIN-SUFFIX,sensors.umetrip.com.cn
+DOMAIN-SUFFIX,sentry-cdn.com
 DOMAIN,sentry-ng.g.smailru.net
 DOMAIN-SUFFIX,sentry.d.mi.com
 DOMAIN-SUFFIX,sentry.d.xiaomi.net
+DOMAIN-SUFFIX,sentry.dev
 DOMAIN,sentry.dev-my.com
 DOMAIN,sentry.dev-my.games
 DOMAIN,sentry.hetzner.company
+DOMAIN-SUFFIX,sentry.io
 DOMAIN,sentry.iptv.rt.ru
 DOMAIN,sentry.kontur.host
 DOMAIN,sentry.mindbox.ru
@@ -779,7 +795,6 @@ DOMAIN,stacks.vk-portal.net
 DOMAIN-SUFFIX,stat.m.jd.com
 DOMAIN-SUFFIX,stat.y.qq.com
 DOMAIN-SUFFIX,stat.youku.com
-DOMAIN-SUFFIX,static.hotjar.com
 DOMAIN-SUFFIX,static.javhd.com
 DOMAIN-SUFFIX,static.sensorsdata.cn
 DOMAIN-SUFFIX,statis.api.3g.youku.com
@@ -790,6 +805,8 @@ DOMAIN-SUFFIX,stats.music.xiaomi.com
 DOMAIN,stats.rustore.ru
 DOMAIN,stats.telega.info
 DOMAIN,stats.vk-portal.net
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN-SUFFIX,syh.zybang.com
 DOMAIN,t.mail.ru
 DOMAIN-SUFFIX,tajs.qq.com

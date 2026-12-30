@@ -1,8 +1,10 @@
 DOMAIN,adeventtracker.spotify.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
 DOMAIN-SUFFIX,ads-pixiv.net
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN,adstudio-assets.scdn.co
-DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN,bloodhound.spotify.com
 DOMAIN,disney.my.sentry.io
 DOMAIN-SUFFIX,insights-collector.gog.com

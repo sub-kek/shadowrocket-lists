@@ -19,10 +19,12 @@ DOMAIN-SUFFIX,alog.umeng.com
 DOMAIN-SUFFIX,alog.umengcloud.com
 DOMAIN-SUFFIX,alogs.umeng.com
 DOMAIN-SUFFIX,alogus.umeng.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN-SUFFIX,analytics.163.com
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN,analytics.mobile.yandex.net
+DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
 DOMAIN,analytics.wildberries.ru
 DOMAIN-SUFFIX,api-secure.amplitude.com
@@ -33,6 +35,7 @@ DOMAIN-SUFFIX,api.amplitude.com
 DOMAIN-SUFFIX,api.eu.amplitude.com
 DOMAIN-SUFFIX,api2.amplitude.com
 DOMAIN,apilog-web.acfun.cn
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,applogcdn.com
@@ -84,7 +87,6 @@ DOMAIN-SUFFIX,dc-o.api.leiniao.com
 DOMAIN-SUFFIX,dc-t.api.leiniao.com
 DOMAIN-SUFFIX,dc-uo.api.leiniao.com
 DOMAIN-SUFFIX,dc-ut.api.leiniao.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,disney.my.sentry.io
 DOMAIN-SUFFIX,dualstack-logs.amap.com
@@ -105,13 +107,11 @@ DOMAIN-SUFFIX,h-adashx.ut.youku.com
 DOMAIN-SUFFIX,h-adashx4yt.ut.taobao.com
 DOMAIN-SUFFIX,htrace.wetvinfo.com
 DOMAIN-SUFFIX,ifacelog.iqiyi.com
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN,incoming-telemetry.thunderbird.net
 DOMAIN,incoming.telemetry.mozilla.org
 DOMAIN-SUFFIX,insights-collector.gog.com
 DOMAIN-SUFFIX,lab.amplitude.com
 DOMAIN-SUFFIX,lab.eu.amplitude.com
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,log-sdk.gifshow.com
 DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
 DOMAIN-SUFFIX,log-upload.mihoyo.com
@@ -214,6 +214,8 @@ DOMAIN-SUFFIX,stats.music.xiaomi.com
 DOMAIN,stats.rustore.ru
 DOMAIN,stats.telega.info
 DOMAIN,stats.vk-portal.net
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN-SUFFIX,telemetry.microsoft.com
 DOMAIN-SUFFIX,tpstelemetry.tencent.com
 DOMAIN-SUFFIX,trace.qq.com
