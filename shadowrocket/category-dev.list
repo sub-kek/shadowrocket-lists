@@ -450,6 +450,7 @@ DOMAIN-SUFFIX,poshtestgallery.com
 DOMAIN-SUFFIX,postgresql.org
 DOMAIN-SUFFIX,postman.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN,psg-int-centralus.cloudapp.net
 DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN-SUFFIX,pub.dev
