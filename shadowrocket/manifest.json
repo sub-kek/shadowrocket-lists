@@ -2,11 +2,11 @@
   "schema_version": 1,
   "upstream": {
     "source": "v2fly-release",
-    "release": "20261230135531",
-    "sha256": "e29a62095193423edbf12777c60dac30cd0d5bfcb4629f45adaf6ffcd4089fb5"
+    "release": "20261231063245",
+    "sha256": "3cfcf44ffce40f29376759b4b5cfd47b35328edc242237c7b8051adb25bea983"
   },
-  "total_rulesets": 2045,
-  "total_rules": 123705,
+  "total_rulesets": 2048,
+  "total_rules": 124102,
   "total_skipped_regex": 425,
   "total_redundant_rules": 4943,
   "rulesets": [
@@ -3069,12 +3069,12 @@
       "category": "category-cn-expat",
       "attribute": "!cn",
       "path": "attributes/category-cn-expat/!cn.list",
-      "bytes": 12449,
-      "sha256": "0e88032acf3f1388d5f13aeb29ed5ee5585ceac5fb4b77b549ee29af3307cdbd",
-      "rules": 385,
+      "bytes": 12478,
+      "sha256": "e0f38d875ad16eefdace04c84b79969f1eca651c7e42f23c145469d7a5461c02",
+      "rules": 386,
       "rule_counts": {
         "DOMAIN": 9,
-        "DOMAIN-SUFFIX": 376,
+        "DOMAIN-SUFFIX": 377,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -8409,12 +8409,12 @@
       "category": "xiaomi",
       "attribute": "!cn",
       "path": "attributes/xiaomi/!cn.list",
-      "bytes": 62,
-      "sha256": "28acdcec3d5a2326d48e2cdebcb86cd79acbda39402721a1c61e4d2c27d26d78",
-      "rules": 2,
+      "bytes": 91,
+      "sha256": "e7aa3586f30f06b23ecbc47941386fdc56cf10dcf847122cbf7c05193d160e1d",
+      "rules": 3,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 2,
+        "DOMAIN-SUFFIX": 3,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -9057,12 +9057,12 @@
     {
       "category": "beisen",
       "path": "beisen.list",
-      "bytes": 206,
-      "sha256": "93a98e9b8129192c1d6cfc35805baac25ad8a030185847ad45f975fc6ef0309e",
-      "rules": 8,
+      "bytes": 231,
+      "sha256": "8680ca3829bcfadefcc33b4fba2312d8bc2a62b1fe27369e36212adb9a1557b1",
+      "rules": 9,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 8,
+        "DOMAIN-SUFFIX": 9,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10233,12 +10233,12 @@
     {
       "category": "category-automobile-cn",
       "path": "category-automobile-cn.list",
-      "bytes": 1349,
-      "sha256": "1efceee810de44bf1f4ee2b1597106d570d9363f71867c814da06fdf2d59ee7f",
-      "rules": 52,
+      "bytes": 1895,
+      "sha256": "a69766576f8f7ee68244ad64cb788f157061dcc6180b3e58d71009a8183429d4",
+      "rules": 72,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 52,
+        "DOMAIN-SUFFIX": 72,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10247,12 +10247,12 @@
     {
       "category": "category-bank-cn",
       "path": "category-bank-cn.list",
-      "bytes": 3830,
-      "sha256": "a6bb1368f0bb2e7035722f2c373a38558b88e919b527468cee5494a55755a79b",
-      "rules": 140,
+      "bytes": 4050,
+      "sha256": "4e2503438ef6c279d4ff76ec66c2e000bcd277cc74428e48d3050195c0b846fa",
+      "rules": 148,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 140,
+        "DOMAIN-SUFFIX": 148,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10303,12 +10303,12 @@
     {
       "category": "category-bank-ru",
       "path": "category-bank-ru.list",
-      "bytes": 9610,
-      "sha256": "2be2594333f645a713da1c4159b32d6f0ae2a72fb090bf8c49f521cdf7fdc117",
-      "rules": 358,
+      "bytes": 9630,
+      "sha256": "3d4ffb60c6b9191279dca5ab6a38e89c395c25a401d99d957f354290edb9b425",
+      "rules": 359,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 358,
+        "DOMAIN-SUFFIX": 359,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10429,12 +10429,12 @@
     {
       "category": "category-cn-expat",
       "path": "category-cn-expat.list",
-      "bytes": 12449,
-      "sha256": "0e88032acf3f1388d5f13aeb29ed5ee5585ceac5fb4b77b549ee29af3307cdbd",
-      "rules": 385,
+      "bytes": 12478,
+      "sha256": "e0f38d875ad16eefdace04c84b79969f1eca651c7e42f23c145469d7a5461c02",
+      "rules": 386,
       "rule_counts": {
         "DOMAIN": 9,
-        "DOMAIN-SUFFIX": 376,
+        "DOMAIN-SUFFIX": 377,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10541,12 +10541,12 @@
     {
       "category": "category-dev-cn",
       "path": "category-dev-cn.list",
-      "bytes": 3840,
-      "sha256": "3aa076c64e2b8f7af2a184de45823a22b8b738a53e7e10deabca05709d446ffd",
-      "rules": 144,
+      "bytes": 3949,
+      "sha256": "2613e7ae3a8a8c7c81982fa2b7b64e9c5afc70a2c3b2f37f04ec55443fd5cf64",
+      "rules": 148,
       "rule_counts": {
         "DOMAIN": 9,
-        "DOMAIN-SUFFIX": 135,
+        "DOMAIN-SUFFIX": 139,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10569,12 +10569,12 @@
     {
       "category": "category-documents-cn",
       "path": "category-documents-cn.list",
-      "bytes": 590,
-      "sha256": "f91dd9f6c492e51279e37119fa050763fb8fad5a21f476cec355583aa76f044b",
-      "rules": 23,
+      "bytes": 663,
+      "sha256": "dd51b5cce897a15f98ae219bf4cc668849363abb4bbf39d21662739522367dcc",
+      "rules": 26,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 23,
+        "DOMAIN-SUFFIX": 26,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10625,12 +10625,12 @@
     {
       "category": "category-education-cn",
       "path": "category-education-cn.list",
-      "bytes": 5540,
-      "sha256": "ff4be3ba329624acc17e5659782bd4830786cb6dc2e3d461178cd8057ef16a5c",
-      "rules": 211,
+      "bytes": 5751,
+      "sha256": "0750989dcb92d64c9f8ff3d7a78597dd8d8e0fb2eae3427e719d07c140550022",
+      "rules": 219,
       "rule_counts": {
         "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 210,
+        "DOMAIN-SUFFIX": 218,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10709,12 +10709,12 @@
     {
       "category": "category-enterprise-query-platform-cn",
       "path": "category-enterprise-query-platform-cn.list",
-      "bytes": 335,
-      "sha256": "0ce7be1ce4aeb986a213fbd8c8186dc6ff13bb1395b8271224b37cef5679f14d",
-      "rules": 13,
+      "bytes": 386,
+      "sha256": "7d63761fe6e54303bf54926b3931c6553f44e42774677a55452d35d6fafa0bd9",
+      "rules": 15,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 13,
+        "DOMAIN-SUFFIX": 15,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10723,12 +10723,12 @@
     {
       "category": "category-entertainment-cn",
       "path": "category-entertainment-cn.list",
-      "bytes": 23879,
-      "sha256": "d384c60aab9b520d95c3a1e478e0112c3a35bf92a52a0ff51a1073195e26c684",
-      "rules": 900,
+      "bytes": 23959,
+      "sha256": "663cafe92652d766e80455c36b6d6c44fe09c788028337da43b2b3693ef16d7d",
+      "rules": 903,
       "rule_counts": {
         "DOMAIN": 12,
-        "DOMAIN-SUFFIX": 888,
+        "DOMAIN-SUFFIX": 891,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 1,
@@ -10765,12 +10765,12 @@
     {
       "category": "category-finance",
       "path": "category-finance.list",
-      "bytes": 36807,
-      "sha256": "81a0eb58a7cfa7887646fb2aa0d246359cc206dec59107347a50148ce42bf9af",
-      "rules": 1273,
+      "bytes": 36827,
+      "sha256": "6dc60ca385e45b965ef08bbaf5a2ac302ea50a3092cdb44fdf0ae83c786256ef",
+      "rules": 1274,
       "rule_counts": {
         "DOMAIN": 3,
-        "DOMAIN-SUFFIX": 1270,
+        "DOMAIN-SUFFIX": 1271,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10891,12 +10891,12 @@
     {
       "category": "category-games-cn",
       "path": "category-games-cn.list",
-      "bytes": 8319,
-      "sha256": "8d29c8f0699cd46f9ec4f18f3ac270d52feba3244cc489daa8fe1f1ef863182e",
-      "rules": 311,
+      "bytes": 8371,
+      "sha256": "97db171b7c152814a0cbe475c9ce21cdb2196896dda419ffef3bac9f1e0c0b30",
+      "rules": 313,
       "rule_counts": {
         "DOMAIN": 2,
-        "DOMAIN-SUFFIX": 309,
+        "DOMAIN-SUFFIX": 311,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 1,
@@ -10905,12 +10905,12 @@
     {
       "category": "category-games",
       "path": "category-games.list",
-      "bytes": 35628,
-      "sha256": "163a0922382718c33a4bfc8c21ee7e4ef83e1951adcbb91d7063af3d9fce82b0",
-      "rules": 1212,
+      "bytes": 35680,
+      "sha256": "5e8794a693327cedb99f2bf3a0ee9408c9647bcabc090bac72f4905d4e7505e6",
+      "rules": 1214,
       "rule_counts": {
         "DOMAIN": 97,
-        "DOMAIN-SUFFIX": 1115,
+        "DOMAIN-SUFFIX": 1117,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 4,
@@ -11045,12 +11045,12 @@
     {
       "category": "category-media-cn",
       "path": "category-media-cn.list",
-      "bytes": 11650,
-      "sha256": "de04e0342e0cb2b6547072e2605e5c8ab694109d7fc77eef6c2977e4330c0cdc",
-      "rules": 446,
+      "bytes": 12265,
+      "sha256": "18837a0577d447655ff78e60a79d959e7c55e8586ac4210ab995a427cc560b69",
+      "rules": 470,
       "rule_counts": {
         "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 445,
+        "DOMAIN-SUFFIX": 469,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -11563,12 +11563,12 @@
     {
       "category": "category-social-media-cn",
       "path": "category-social-media-cn.list",
-      "bytes": 2315,
-      "sha256": "b5ab8bbe5cd4c8621f17d57ccb930dff78458c85790d4d0f8cf0aaf4032d2cb2",
-      "rules": 91,
+      "bytes": 2340,
+      "sha256": "937d76f7ac882af7f908390e2e02d6148a2fd3ac65d05f28324a6e4ced54a2eb",
+      "rules": 92,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 91,
+        "DOMAIN-SUFFIX": 92,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -12221,12 +12221,12 @@
     {
       "category": "citic",
       "path": "citic.list",
-      "bytes": 468,
-      "sha256": "48432958be47ca3925b03e3ea71db29c7642e7a44910b0c39cc62ef19cfb00ef",
-      "rules": 17,
+      "bytes": 522,
+      "sha256": "15924c768e71741d7c6e4aba01230f7869ebf87dbc4216f0d36b8616d9608402",
+      "rules": 19,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 17,
+        "DOMAIN-SUFFIX": 19,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -12473,12 +12473,12 @@
     {
       "category": "cn",
       "path": "cn.list",
-      "bytes": 171867,
-      "sha256": "d5ef6d49525defe2a22013cdf0cb3dcaf2a7fd6718d74f3adf1eb609ed78d60a",
-      "rules": 6396,
+      "bytes": 174678,
+      "sha256": "4dff6a004e763d0ba540245d4739a668a6c6aecda2b7444b73c7f310e798da75",
+      "rules": 6502,
       "rule_counts": {
         "DOMAIN": 12,
-        "DOMAIN-SUFFIX": 6384,
+        "DOMAIN-SUFFIX": 6490,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 3,
@@ -12977,12 +12977,12 @@
     {
       "category": "ctrip",
       "path": "ctrip.list",
-      "bytes": 1009,
-      "sha256": "4dc6fa5da14781e09e4430197d52e01deeb5f888c96b085cee13f1242db0abe3",
-      "rules": 39,
+      "bytes": 1034,
+      "sha256": "2b46e8d3489c2418f5ae331051caea906f962f28cfda9559210334648298a5fb",
+      "rules": 40,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 39,
+        "DOMAIN-SUFFIX": 40,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -13425,12 +13425,12 @@
     {
       "category": "didi",
       "path": "didi.list",
-      "bytes": 346,
-      "sha256": "107fd6d6eeea75354f1e71b31b2675a972c3aaea787bac34071ea7286baaa9a4",
-      "rules": 12,
+      "bytes": 379,
+      "sha256": "767dbb427ce6c954691398bfb1223e10f2b9ce7dfad0711fc43c6f5dce28c889",
+      "rules": 13,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 12,
+        "DOMAIN-SUFFIX": 13,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -15525,12 +15525,12 @@
     {
       "category": "geolocation-!cn",
       "path": "geolocation-!cn.list",
-      "bytes": 696371,
-      "sha256": "6d86fd5f5ec5a58eeeeb3ad1c75e2899a8f79645ffa0e76b21caeb72a4dada5d",
-      "rules": 24335,
+      "bytes": 696391,
+      "sha256": "a0fc2d7501c8690a90b85634f259640644a9945917a4ec19e266057f72bd5162",
+      "rules": 24336,
       "rule_counts": {
         "DOMAIN": 139,
-        "DOMAIN-SUFFIX": 24196,
+        "DOMAIN-SUFFIX": 24197,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 158,
@@ -15539,12 +15539,12 @@
     {
       "category": "geolocation-cn",
       "path": "geolocation-cn.list",
-      "bytes": 218842,
-      "sha256": "d5eaf8a6e91c0a2a10dbaeb60609d01f01778921cd851d3386c7d66210c1067e",
-      "rules": 8181,
+      "bytes": 222761,
+      "sha256": "7f58761d6e48815fdf83571d08acff178b7e724ef98af05e800646b9901e1517",
+      "rules": 8329,
       "rule_counts": {
         "DOMAIN": 14,
-        "DOMAIN-SUFFIX": 8167,
+        "DOMAIN-SUFFIX": 8315,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 3,
@@ -17275,12 +17275,12 @@
     {
       "category": "iflytek",
       "path": "iflytek.list",
-      "bytes": 284,
-      "sha256": "52d491918ab9dddf9c3ea1773cc6973f5bf1ff093c699bd5a4dc4facbd9e10f9",
-      "rules": 11,
+      "bytes": 619,
+      "sha256": "e59acbf7ccbde4be29a948997be1cc99d9e1a1e65d3222d539cdaeca699941aa",
+      "rules": 23,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 11,
+        "DOMAIN-SUFFIX": 23,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -18387,6 +18387,20 @@
       "rule_counts": {
         "DOMAIN": 0,
         "DOMAIN-SUFFIX": 1,
+        "DOMAIN-KEYWORD": 0
+      },
+      "skipped_regex": 0,
+      "redundant_rules": 0
+    },
+    {
+      "category": "kingdee",
+      "path": "kingdee.list",
+      "bytes": 371,
+      "sha256": "78c4cced24c4b61167d22c3d8f211a614f8fbcd739ae0b3305b6d0ad4889987c",
+      "rules": 14,
+      "rule_counts": {
+        "DOMAIN": 0,
+        "DOMAIN-SUFFIX": 14,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -19865,12 +19879,12 @@
     {
       "category": "meituan",
       "path": "meituan.list",
-      "bytes": 482,
-      "sha256": "59118db9c934c4242dfd8aba4f1bc837e217f13b54bc99f8ca035544e5eb5913",
-      "rules": 19,
+      "bytes": 528,
+      "sha256": "6903978577cd3d65d61bd1e8250c9af1b74c84c88f2addc859bbe6a7ec13c79d",
+      "rules": 21,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 19,
+        "DOMAIN-SUFFIX": 21,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -21019,6 +21033,20 @@
       "rule_counts": {
         "DOMAIN": 0,
         "DOMAIN-SUFFIX": 2,
+        "DOMAIN-KEYWORD": 0
+      },
+      "skipped_regex": 0,
+      "redundant_rules": 0
+    },
+    {
+      "category": "nfnews",
+      "path": "nfnews.list",
+      "bytes": 173,
+      "sha256": "7862593ffb0a2366e636f4d5ea01f5d894a62b0fee37805c1400dc832125c643",
+      "rules": 7,
+      "rule_counts": {
+        "DOMAIN": 0,
+        "DOMAIN-SUFFIX": 7,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -24275,12 +24303,12 @@
     {
       "category": "sina",
       "path": "sina.list",
-      "bytes": 653,
-      "sha256": "cd269daa9b1b2b4bb5d33c4c6d5c9097389f0944a5ca7b7a9be0b68a3e5d1c45",
-      "rules": 27,
+      "bytes": 678,
+      "sha256": "37ce926b44210f4f22c88ad1f60489cfafe81c2e1a1188b1f14c2b2124804e30",
+      "rules": 28,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 27,
+        "DOMAIN-SUFFIX": 28,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -25605,12 +25633,12 @@
     {
       "category": "tbank-ru",
       "path": "tbank-ru.list",
-      "bytes": 3161,
-      "sha256": "35566b36677893473e40a41c41dc2bfe9afa5d68337587d9ab53da81092a7f65",
-      "rules": 112,
+      "bytes": 3181,
+      "sha256": "1d5c2686becdf2529685a880c915e1516baa837c213e2f2c8de230f123c2f40b",
+      "rules": 113,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 112,
+        "DOMAIN-SUFFIX": 113,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -25815,12 +25843,12 @@
     {
       "category": "tencent",
       "path": "tencent.list",
-      "bytes": 15292,
-      "sha256": "46e5b79770744dfac0a8432f1750b38be86f02739a66d5c3cb16768df31ae2dd",
-      "rules": 560,
+      "bytes": 15466,
+      "sha256": "ade892af99b695fdacb2cf63edbbbe8b518e6781eac3a594409444bd5d6321e2",
+      "rules": 566,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 560,
+        "DOMAIN-SUFFIX": 566,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -28293,12 +28321,12 @@
     {
       "category": "xiaomi",
       "path": "xiaomi.list",
-      "bytes": 1335,
-      "sha256": "b1bb19130547b1f533342dc46d5d86a608299e7e8ac647af3a18876df8038ed0",
-      "rules": 50,
+      "bytes": 1416,
+      "sha256": "e2cc3992df99aba64bbb965b2fd45bb98ae5bfc9236dc787689e344ce06b7abb",
+      "rules": 53,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 50,
+        "DOMAIN-SUFFIX": 53,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -28355,6 +28383,20 @@
       "rule_counts": {
         "DOMAIN": 0,
         "DOMAIN-SUFFIX": 1,
+        "DOMAIN-KEYWORD": 0
+      },
+      "skipped_regex": 0,
+      "redundant_rules": 0
+    },
+    {
+      "category": "xinhua",
+      "path": "xinhua.list",
+      "bytes": 233,
+      "sha256": "92b8ccfa921f8c28d93e4ec9cc8c818ef9265c585ecfa9d3321717c822473404",
+      "rules": 9,
+      "rule_counts": {
+        "DOMAIN": 0,
+        "DOMAIN-SUFFIX": 9,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
