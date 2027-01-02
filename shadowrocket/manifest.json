@@ -2,11 +2,11 @@
   "schema_version": 1,
   "upstream": {
     "source": "v2fly-release",
-    "release": "20261231063245",
-    "sha256": "3cfcf44ffce40f29376759b4b5cfd47b35328edc242237c7b8051adb25bea983"
+    "release": "20270101043415",
+    "sha256": "c4c8600fda8bf721309ab1cddd1daf6e398bc3b753dda3afbe7f62750ff27b52"
   },
   "total_rulesets": 2048,
-  "total_rules": 124102,
+  "total_rules": 124107,
   "total_skipped_regex": 425,
   "total_redundant_rules": 4943,
   "rulesets": [
@@ -10303,12 +10303,12 @@
     {
       "category": "category-bank-ru",
       "path": "category-bank-ru.list",
-      "bytes": 9630,
-      "sha256": "3d4ffb60c6b9191279dca5ab6a38e89c395c25a401d99d957f354290edb9b425",
-      "rules": 359,
+      "bytes": 9697,
+      "sha256": "a3dd84376405344df6a00bc144085c98e5968f98602259c6d2a60a1bd00c21c0",
+      "rules": 361,
       "rule_counts": {
         "DOMAIN": 0,
-        "DOMAIN-SUFFIX": 359,
+        "DOMAIN-SUFFIX": 361,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -10765,12 +10765,12 @@
     {
       "category": "category-finance",
       "path": "category-finance.list",
-      "bytes": 36827,
-      "sha256": "6dc60ca385e45b965ef08bbaf5a2ac302ea50a3092cdb44fdf0ae83c786256ef",
-      "rules": 1274,
+      "bytes": 36894,
+      "sha256": "8f0b03dd0b8c3650df7e5cca8ca920d9116a4800c16ca1e510546078e63db5c7",
+      "rules": 1276,
       "rule_counts": {
         "DOMAIN": 3,
-        "DOMAIN-SUFFIX": 1271,
+        "DOMAIN-SUFFIX": 1273,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
@@ -11395,12 +11395,12 @@
     {
       "category": "category-public-tracker",
       "path": "category-public-tracker.list",
-      "bytes": 7282,
-      "sha256": "e5a242d7ae329b1a4946f68dc6298ce07c64ab4b5d95fbfc8d498cdfc2590140",
-      "rules": 269,
+      "bytes": 7308,
+      "sha256": "c96f17c64529a20174634c709fbd31511787c20e70741eba432f3c01e112a6dc",
+      "rules": 270,
       "rule_counts": {
         "DOMAIN": 197,
-        "DOMAIN-SUFFIX": 72,
+        "DOMAIN-SUFFIX": 73,
         "DOMAIN-KEYWORD": 0
       },
       "skipped_regex": 0,
